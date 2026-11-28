@@ -1,0 +1,19 @@
+{
+  "repo": "jazzenchen/agent-hud-open",
+  "url": "https://github.com/jazzenchen/agent-hud-open",
+  "title": "Agent HUD — пульт для AI-агентов",
+  "category": "ai-skill",
+  "text": "<b>🛰 Agent HUD — пульт для Claude Code, Codex и ещё 25 AI-агентов</b>\n\nКогда параллельно работают несколько агентов, легко пропустить, кто ждёт подтверждения, а кто упёрся в лимит. Agent HUD собирает всё в одном месте — на краю экрана, в телефоне и на часах.\n\n<b>Что умеет:</b>\n• Квоты, балансы и токены за сутки по каждому агенту\n• Разрешить или запретить вызов инструмента и ответить агенту прямо из HUD\n• Веб-страница со всеми сессиями: открывается на ПК, телефоне или планшете в той же сети\n• Приложение для iPhone и Apple Watch: голосовая заметка с часов становится сессией Codex\n• Встроенный MCP-сервер: Claude Code может попросить Codex проверить изменения\n\n💻 <b>Платформы:</b> macOS · Windows · Linux + телефон (браузер, iPhone, Apple Watch)\n⚡ <b>Установка:</b> <code>npx @agenthud/install</code> (Mac: <code>brew install --cask jazzenchen/tap/agent-hud</code>)\n⭐ 965 · Rust · Apache-2.0\n\n#ai #claudecode #агенты\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/jazzenchen/agent-hud-open/HEAD/docs/art/workbench.png"
+    },
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/jazzenchen/agent-hud-open/HEAD/docs/art/phone.png"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/jazzenchen/agent-hud-open",
+  "created_at": "2026-11-28T21:40:39+03:00"
+}

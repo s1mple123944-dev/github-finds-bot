@@ -1,0 +1,15 @@
+{
+  "repo": "agentes-chat/agentes-chat",
+  "url": "https://github.com/agentes-chat/agentes-chat",
+  "title": "agentes.chat — self-hosted Slack с AI-агентами",
+  "category": "self-hosted",
+  "text": "<b>💬 agentes.chat — свой Slack, где в каналах работают AI-агенты</b>\n\nOpen-source замена командному чату с прикрученными ботами: люди и агенты сидят в одних каналах и DM, а всё крутится на вашем сервере.\n\n<b>Что умеет:</b>\n• У каждого агента роль, владелец и месячный бюджет; модели — Claude, OpenAI, Gemini, DeepSeek, OpenRouter и др.\n• Merge, deploy и прочие опасные действия ждут одобрения карточкой прямо в чате\n• MCP-коннекторы (Linear, Sentry, Notion, Stripe) с доступами для каждого агента\n• Агенты читают и пишут почту, делают SQL-запросы к Postgres только на чтение\n• Импорт агентов из других приложений, интерфейс на 14 языках, включая русский\n\n💻 <b>Платформы:</b> веб · Windows · macOS · Linux · iPhone · Android (приложения в бете); сервер — Linux + Docker\n⚡ <b>Установка:</b> <code>curl -fsSL https://agentes.chat/install | sh</code>\n⭐ 2.1k · TypeScript · AGPL-3.0\n\n#selfhosted #ai #агенты\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/agentes-chat/agentes-chat/HEAD/docs/media/readme-hero.png"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/agentes-chat/agentes-chat",
+  "created_at": "2026-11-29T14:40:41+03:00"
+}

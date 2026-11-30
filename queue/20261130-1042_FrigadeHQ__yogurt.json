@@ -1,0 +1,19 @@
+{
+  "repo": "FrigadeHQ/yogurt",
+  "url": "https://github.com/FrigadeHQ/yogurt",
+  "title": "Yogurt — приватные AI-заметки встреч",
+  "category": "app",
+  "text": "<b>🥣 Yogurt — AI-заметки встреч, которые не покидают твой компьютер</b>\n\nБесплатная open-source альтернатива Granola, Otter и Fireflies: без бота в созвоне и без аккаунта. Запись, расшифровка и саммари идут локально — в сеть приложение ходит только за моделями и обновлениями.\n\n<b>Что умеет:</b>\n• Пишет микрофон и звук звонка, расшифровывает речь на лету (whisper.cpp)\n• Сам составляет итоги встречи с учётом твоих заметок — локальной моделью через llama.cpp\n• Подписывает спикеров из Zoom, Teams и Meet, отвечает на вопросы по всем встречам со ссылками на источники\n• Сам останавливает запись, когда звонок закончился; экспорт в Markdown\n• Локальный MCP-сервер: AI-ассистент может читать заметки и расшифровки (по умолчанию выключен)\n\n💻 <b>Платформы:</b> Windows 10+ · macOS 14.4+ (Apple silicon) · Linux\n⚡ <b>Установка:</b> скачать .exe / .dmg / AppImage из последнего релиза\n⭐ 3.9k · TypeScript · MIT\n\n#ai #приватность #windows\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "video",
+      "url": "https://github.com/user-attachments/assets/da16b894-beb1-491a-89e1-fd10666dc9b8"
+    },
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/FrigadeHQ/yogurt/HEAD/docs/assets/readme-banner-app-light.webp"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/FrigadeHQ/yogurt",
+  "created_at": "2026-11-30T10:42:16+03:00"
+}

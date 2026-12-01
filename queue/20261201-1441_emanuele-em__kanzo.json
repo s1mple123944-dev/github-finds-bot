@@ -1,0 +1,15 @@
+{
+  "repo": "emanuele-em/kanzo",
+  "url": "https://github.com/emanuele-em/kanzo",
+  "title": "Kanzo — канбан-доска для людей и AI-агентов",
+  "category": "mcp",
+  "text": "<b>🗂 Kanzo — канбан-доска для вас и ваших AI-агентов</b>\n\nВедёте задачи, а Claude Code или Codex сами берут карточки, двигают их и комментируют. Один бинарник на 4,7 МБ, 5 МБ памяти, без облака и настройки.\n\n<b>Что умеет:</b>\n• Доска в браузере для вас, MCP для агентов и команда <code>kanzo</code> для терминала\n• Ответы агентам — 10–60 токенов простого текста, список инструментов ~1000 токенов за сессию\n• Поиск задач по всем проектам через ⌘K, зависимости между задачами\n• Общая доска: «поделиться» на одном компьютере и подключиться по IP с других\n• Работает даже на Raspberry Pi\n\n💻 <b>Платформы:</b> Windows · macOS · Linux (доска — в браузере)\n⚡ <b>Установка:</b> скрипт из README, затем <code>claude mcp add kanzo --scope user -- kanzo mcp</code>\n⭐ 1.4k · Rust · AGPL-3.0\n\n#mcp #selfhosted #agents\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "animation",
+      "url": "https://raw.githubusercontent.com/emanuele-em/kanzo/HEAD/docs/img/board-light.gif"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/emanuele-em/kanzo",
+  "created_at": "2026-12-01T14:41:41+03:00"
+}

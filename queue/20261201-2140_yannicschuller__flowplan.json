@@ -1,0 +1,19 @@
+{
+  "repo": "yannicschuller/flowplan",
+  "url": "https://github.com/yannicschuller/flowplan",
+  "title": "Flowplan — open-source замена Notion и Confluence",
+  "category": "self-hosted",
+  "text": "<b>🗂 Flowplan — open-source замена Notion и Confluence на своём сервере</b>\n\nДокументы, базы данных, доски и дневник в одном дереве страниц — без подписки и без отправки ваших заметок в чужое облако. Поднимается одним контейнером с SQLite.\n\n<b>Что умеет:</b>\n• Базы с 11 видами: таблица, доска, календарь, таймлайн\n• Совместное редактирование в реальном времени, комментарии, доступ по ссылке с паролем\n• Вайтборды, рукописные блокноты, флеш-карточки, спринты\n• AI по желанию: локально через Ollama или ключ OpenAI/Anthropic/Gemini\n• Импорт из Notion, Obsidian, Confluence, Jira, Trello; экспорт в Markdown и CSV\n\n💻 <b>Платформы:</b> браузер — любое устройство · Windows · macOS · Linux · iOS (App Store) · Android (APK)\n⚡ <b>Установка:</b> <code>docker run -d -p 3000:3000 -v flowplan:/app/data ghcr.io/yannicschuller/flowplan:latest</code>\n⭐ 251 · TypeScript · AGPL-3.0\n\n#selfhosted #notion #productivity\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "animation",
+      "url": "https://raw.githubusercontent.com/yannicschuller/flowplan/HEAD/.github/assets/readme/hero.gif"
+    },
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/yannicschuller/flowplan/HEAD/.github/assets/readme/screenshot-document-light.png"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/yannicschuller/flowplan",
+  "created_at": "2026-12-01T21:40:37+03:00"
+}

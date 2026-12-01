@@ -1,0 +1,19 @@
+{
+  "repo": "erkamyaman/safe-anything",
+  "url": "https://github.com/erkamyaman/safe-anything",
+  "title": "safe-anything — сканер дыр в коде и в настройках AI-агента",
+  "category": "dev-tool",
+  "text": "<b>🛡 safe-anything — сканер дыр в коде и в настройках AI-агента</b>\n\nОдна команда находит уязвимости, утёкшие ключи и опасный конфиг — до того, как это найдёт кто-то другой. Пригодится всем, кто пишет код вместе с Claude Code, Codex или Cursor.\n\n<b>Что умеет:</b>\n• XSS, SQL-инъекции и другие уязвимости: 110+ правил, 9 языков\n• Ключи, токены и ошибки в .env (секреты за <code>NEXT_PUBLIC_</code>, <code>VITE_</code>) — в выводе всегда скрыты\n• Docker, GitHub Actions, Kubernetes, Terraform, nginx, настройки Android и iOS, зависимости по базе OSV.dev\n• Проверяет сетап агента: токен в .mcp.json, bypassPermissions, curl | sh в хуках, скилл, читающий ~/.ssh\n• Работает как MCP-сервер, плагин Claude Code и GitHub Action; есть режим <code>--offline</code>\n\n💻 <b>Платформы:</b> Windows · macOS · Linux\n⚡ <b>Установка:</b> <code>npx safe-anything .</code> или <code>cargo install safe-anything</code>\n⭐ 935 · Rust · MIT\n\n#devtools #security #mcp\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "animation",
+      "url": "https://raw.githubusercontent.com/erkamyaman/safe-anything/HEAD/docs/assets/terminal.gif"
+    },
+    {
+      "type": "animation",
+      "url": "https://raw.githubusercontent.com/erkamyaman/safe-anything/HEAD/docs/assets/nextjs-public-env.gif"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/erkamyaman/safe-anything",
+  "created_at": "2026-12-01T10:40:46+03:00"
+}

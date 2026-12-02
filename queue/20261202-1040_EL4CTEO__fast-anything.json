@@ -1,0 +1,19 @@
+{
+  "repo": "EL4CTEO/fast-anything",
+  "url": "https://github.com/EL4CTEO/fast-anything",
+  "title": "fast-anything — ускорь приложение, переписав в Rust только медленные 5%",
+  "category": "ai-skill",
+  "text": "<b>⚡ fast-anything — ускорь приложение, переписав в Rust только медленные 5%</b>\n\nИнструмент находит функции, где уходит основное время, и поручает вашему AI-агенту портировать в Rust только их — с проверкой, что результат тот же.\n\n<b>Что умеет:</b>\n• <code>scan</code> профилирует приложение и ранжирует функции по времени и «портируемости»\n• Записывает реальные вызовы и сверяет с ними порт: до 500 вызовов + краевые случаи (NaN, пустые, не-ASCII)\n• Каждый 5-й вызов прячет от агента — подогнать порт под тесты не выйдет\n• Rust включается и выключается одной командой, <code>bench</code> сравнивает с оригиналом\n• 13 языков: Python, Node/TS, Ruby, Java, Go, PHP, C/C++, C# и др.\n\n💻 <b>Платформы:</b> Windows · Linux · macOS (npm / cargo); агенты — Claude Code, Codex\n⚡ <b>Установка:</b> <code>npm i -g @el4cteo/fast-anything</code>\n⭐ 5.4k · Rust · Apache-2.0\n\n#ai #claudecode #rust\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "animation",
+      "url": "https://raw.githubusercontent.com/EL4CTEO/fast-anything/main/docs/assets/demo.gif"
+    },
+    {
+      "type": "animation",
+      "url": "https://raw.githubusercontent.com/EL4CTEO/fast-anything/main/docs/assets/verify.gif"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/EL4CTEO/fast-anything",
+  "created_at": "2026-12-02T10:40:40+03:00"
+}

@@ -1,0 +1,19 @@
+{
+  "repo": "FortoGraphy/prism-download-manager",
+  "url": "https://github.com/FortoGraphy/prism-download-manager",
+  "title": "Prism — бесплатная open-source замена IDM",
+  "category": "app",
+  "text": "<b>🌈 Prism — бесплатная open-source замена IDM</b>\n\nКачает файлы в десятки потоков и не теряет прогресс, если упал интернет, ноутбук уснул или программа вылетела. Кликнул ссылку в браузере — Prism перехватил загрузку.\n\n<b>Что умеет:</b>\n• До 32 параллельных соединений на один файл, докачка с проверкой ETag\n• Видео с YouTube и 1800+ сайтов (yt-dlp): MP4 до 8K/HDR или только MP3\n• HTTP(S), FTP, HLS/DASH, торренты и magnet-ссылки\n• AI-модели с Hugging Face по названию с проверкой SHA-256\n• Очереди и планировщик: скачать ночью и уснуть\n\n💻 <b>Платформы:</b> Windows · macOS (Intel и Apple Silicon) · Linux + расширение для Chrome\n⚡ <b>Установка:</b> скачать из релизов: .exe/.msi/portable для Windows, .dmg для macOS, .deb/.rpm/AppImage для Linux\n⭐ 3k · Rust · MIT\n\n#app #downloadmanager #windows\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "animation",
+      "url": "https://raw.githubusercontent.com/FortoGraphy/prism-download-manager/HEAD/docs/media/teaser.gif"
+    },
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/FortoGraphy/prism-download-manager/HEAD/docs/screenshots/details-window.png"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/FortoGraphy/prism-download-manager",
+  "created_at": "2026-12-02T21:41:20+03:00"
+}

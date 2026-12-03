@@ -1,0 +1,15 @@
+{
+  "repo": "jordond/dfdu",
+  "url": "https://github.com/jordond/dfdu",
+  "title": "dfdu — браузер занятого места на диске",
+  "category": "cli",
+  "text": "<b>💾 dfdu — куда делось место на диске</b>\n\nБыстрый браузер занятого места в терминале и в отдельном окне: показывает, из чего состоит диск (кэши, сборки, эмуляторы, контейнеры), и подсказывает, что можно смело удалить.\n\n<b>Что умеет:</b>\n• Параллельно сканирует диск — смотреть можно, не дожидаясь конца\n• Режим очистки: находит кэши, папки сборок, SDK и старые установщики, говорит, насколько безопасно удалять и сколько освободится\n• Treemap, дерево, дубликаты и самые большие файлы — в одну клавишу\n• Повторный запуск сразу открывает прошлый скан и обновляет только изменения\n• Работает по ssh на другой машине, есть вывод в JSON и CI-режим\n\n💻 <b>Платформы:</b> Windows · macOS · Linux (терминал и десктоп-приложение)\n⚡ <b>Установка:</b> <code>brew install jordond/tap/dfdu</code> (macOS/Linux), на Windows — PowerShell-установщик из README\n⭐ 214 · Rust · MIT\n\n#cli #windows #macos\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "animation",
+      "url": "https://raw.githubusercontent.com/jordond/dfdu/main/assets/demos/browse.gif"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/jordond/dfdu",
+  "created_at": "2026-12-03T21:41:23+03:00"
+}

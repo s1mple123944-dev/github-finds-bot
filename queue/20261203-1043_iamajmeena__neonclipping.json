@@ -1,0 +1,10 @@
+{
+  "repo": "iamajmeena/neonclipping",
+  "url": "https://github.com/iamajmeena/neonclipping",
+  "title": "NeonClipping — локальная нарезка видео в шортсы",
+  "category": "other",
+  "text": "<b>🎬 NeonClipping — нарезка длинных видео в шортсы прямо на вашем ПК</b>\n\nВставляете ссылку на YouTube, Twitch или Kick (или свой MP4) — получаете вертикальные клипы с субтитрами, заголовком и хуком. Бесплатная локальная замена OpusClip: без аккаунта, подписки и загрузки куда-либо.\n\n<b>Что умеет:</b>\n• Ищет лучшие моменты по всплескам громкости и крикам, а локальная LLM (Ollama) оценивает их и пишет заголовок и хук\n• Скачивает только выбранные куски, рендерит 1080×1920 с вшитыми субтитрами\n• Live-режим: пишет стрим и режет клип на каждый всплеск чата\n• Длина клипа задаётся (например, 30–80 с), обрезка по концу фразы\n• Учится на ваших оценках клипов — всё хранится локально\n\n💻 <b>Платформы:</b> Windows · macOS · Linux\n⚡ <b>Установка:</b> <code>git clone</code> и <code>run.ps1</code> (Windows) или <code>run.sh</code> (macOS/Linux); нужны Python 3.10–3.13 и FFmpeg\n⭐ 3.2k · Python · AGPL-3.0\n\n#ai #видео #shorts\n\n🔗 {link}",
+  "media": [],
+  "fallback_image": "https://opengraph.githubassets.com/1/iamajmeena/neonclipping",
+  "created_at": "2026-12-03T10:43:59+03:00"
+}

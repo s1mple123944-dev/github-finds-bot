@@ -1,0 +1,19 @@
+{
+  "repo": "sherwinvishesh/clara",
+  "url": "https://github.com/sherwinvishesh/clara",
+  "title": "Clara — канбан-доска для людей и AI-агентов",
+  "category": "mcp",
+  "text": "<b>🗂 Clara — канбан-доска, на которой работают и люди, и AI-агенты</b>\n\nТаск-трекер для команд, которые пишут код вместе с агентами. Вся доска — папка Markdown-файлов в репозитории: без сервера, базы и аккаунта.\n\n<b>Что умеет:</b>\n• Люди работают через CLI или веб-доску, агенты — через MCP (19 инструментов: взять задачу, задать вопрос, сдать работу)\n• <code>clara start APP-1</code> открывает Claude Code на тикете в отдельном git worktree\n• Агент не может сам закрыть задачу: нужны пройденные проверки и одобрение человека\n• «Второй мозг» — связанный граф заметок, тикетов, спринтов и кода с <code>[[ссылками]]</code> и открытием в Obsidian\n• Сам пишет итоги чатов, планирование и ретро спринтов, стендапы\n\n💻 <b>Платформы:</b> Windows · macOS · Linux (Node 22+), веб-доска в браузере\n⚡ <b>Установка:</b> <code>npm install --save-dev clara-ipm</code>, затем <code>npx clara init</code>\n⭐ 790 · TypeScript · Apache-2.0\n\n#mcp #ClaudeCode #AIагенты\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "video",
+      "url": "https://sherwinvishesh.github.io/clara/docs/media/demo.mp4"
+    },
+    {
+      "type": "animation",
+      "url": "https://sherwinvishesh.github.io/clara/docs/media/demo.gif"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/sherwinvishesh/clara",
+  "created_at": "2026-12-03T14:39:44+03:00"
+}

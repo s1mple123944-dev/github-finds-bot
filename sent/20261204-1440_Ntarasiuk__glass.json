@@ -6,5 +6,7 @@
   "text": "<b>🪟 Glass — удалённый рабочий стол с задержкой ~20 мс прямо в браузере</b>\n\nХотите управлять компьютером с iPad или телефона, но не ставить никаких приложений? Glass поднимает хост на Mac, Windows или Linux, а подключаетесь вы из обычного браузера.\n\n<b>Что умеет:</b>\n• Аппаратное кодирование, WebTransport, до 120 fps и около 20 мс задержки\n• Звук, общий буфер обмена и передача файлов и целых папок\n• Микрофон телефона или iPad работает как микрофон компьютера\n• Одноразовые ссылки для доступа: только просмотр, лимит по времени, Face ID\n• Все машины в одном меню через Tailscale и локальную сеть, Wake-on-LAN\n\n💻 <b>Платформы:</b> хост — macOS · Windows (бета) · Linux; управление — любой браузер: iPhone, iPad, Android, ПК\n⚡ <b>Установка:</b> <code>curl -fsSL glassdesk.dev | sh</code> (Windows: <code>irm glassdesk.dev/install.ps1 | iex</code>)\n⭐ 262 · Rust · MIT\n\n#crossdevice #удалённыйдоступ #selfhosted\n\n🔗 {link}",
   "media": [],
   "fallback_image": "https://opengraph.githubassets.com/1/Ntarasiuk/glass",
-  "created_at": "2026-12-04T14:40:38.568409+03:00"
+  "created_at": "2026-12-04T14:40:38.568409+03:00",
+  "sent_at": "2026-12-04T11:40:53",
+  "message_id": 35
 }

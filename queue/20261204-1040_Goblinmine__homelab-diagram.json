@@ -1,0 +1,19 @@
+{
+  "repo": "Goblinmine/homelab-diagram",
+  "url": "https://github.com/Goblinmine/homelab-diagram",
+  "title": "Homelab Diagram — схема домашней сети с портами и VLAN",
+  "category": "self-hosted",
+  "text": "<b>🗺 Homelab Diagram — схема домашней сети, которая понимает порты и VLAN</b>\n\nРедактор сетевых схем для хоумлаба: знает, что такое порт свитча, VLAN и контейнер Proxmox. Опишите свою лабу (или поручите это AI) и подправьте схему перетаскиванием.\n\n<b>Что умеет:</b>\n• Таблица портов свитча и VLAN прямо на схеме\n• Proxmox-серверы с их VM и контейнерами\n• AI проводит с вами интервью и пишет файл проекта — редактор сам всё расставит\n• Экспорт в PNG/SVG со скрытием домена и имён Wi-Fi — для Reddit, вики, документации\n• Работает в браузере, данные остаются у вас\n\n💻 <b>Платформы:</b> браузер — любое устройство · Windows · macOS · Linux · Docker\n⚡ <b>Установка:</b> открыть goblinmine.github.io/homelab-diagram или <code>docker run -d -p 8080:8080 ghcr.io/goblinmine/homelab-diagram:latest</code>\n⭐ 2.2k · C# · MIT\n\n#selfhosted #homelab #сеть\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/Goblinmine/homelab-diagram/HEAD/docs/example.png"
+    },
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/Goblinmine/homelab-diagram/HEAD/docs/editor.png"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/Goblinmine/homelab-diagram",
+  "created_at": "2026-12-04T10:40:06+03:00"
+}

@@ -1,0 +1,15 @@
+{
+  "repo": "l0ng-ai/openidea",
+  "url": "https://github.com/l0ng-ai/openidea",
+  "title": "OpenIDEA — IDE в стиле IntelliJ IDEA на Rust",
+  "category": "dev-tool",
+  "text": "<b>🦀 OpenIDEA — IDE в стиле IntelliJ IDEA, переписанная на Rust</b>\n\nПривычная раскладка, окна инструментов и поиск «везде» от IntelliJ IDEA — но в быстром нативном приложении на Rust. Для тех, кого JetBrains-IDE раздражает тяжестью.\n\n<b>Что умеет:</b>\n• Редактор и code insight для 60+ языков\n• Отладчик, Git и встроенный терминал\n• Клиенты баз данных и HTTP прямо в IDE\n• По замерам автора: окно проекта за 0.9 с против 3.1 с у IDEA, памяти 169 МБ против 2 ГБ\n• Поддержка плагинов\n\n💻 <b>Платформы:</b> Windows · macOS · Linux\n⚡ <b>Установка:</b> скачать релиз под свою ОС, на macOS — <code>brew install --cask l0ng-ai/tap/openidea</code>\n⭐ 12.7k · TypeScript/Rust · Apache-2.0\n\n#devtool #ide #rust\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "video",
+      "url": "https://github.com/user-attachments/assets/234dd54c-1255-4b3a-b35c-533d78d737c0"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/l0ng-ai/openidea",
+  "created_at": "2026-12-04T21:40:56+03:00"
+}

@@ -1,0 +1,19 @@
+{
+  "repo": "wrong-nebula/forma",
+  "url": "https://github.com/wrong-nebula/forma",
+  "title": "Forma — безголовый Blender для AI-агентов",
+  "category": "mcp",
+  "text": "<b>🧊 Forma — «безголовый Blender» для AI-агентов</b>\n\nАгенту нужно смоделировать деталь, корпус или 3D-ассет, а Blender весит почти гигабайт. Forma — переписанное на чистом Rust 3D-ядро на ~1,7 МБ: модель описывается кодом, а на выходе готовые файлы и рендер.\n\n<b>Что умеет:</b>\n• Булевы операции, фаски, оболочки, сглаживание, резьба, loft, sweep, 3D-текст\n• Экспорт в .glb, .step, .3mf, .stl, .obj, .svg и .png\n• Рендер в 4 видах без GPU и SVG-чертежи с размерами\n• Линтер модели: пересечения, зазоры и касания деталей\n• Подключается как MCP-сервер, CLI или Agent Skill\n\n💻 <b>Платформы:</b> Windows · macOS · Linux (npm/WASM)\n⚡ <b>Установка:</b> <code>npm install forma-3d</code>, MCP — <code>npx -p forma-3d forma-3d-mcp</code>\n⭐ 9.3k · Rust · GPL-3.0\n\n#mcp #ai #3d\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/wrong-nebula/forma/HEAD/assets/readme_quad_views.png"
+    },
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/wrong-nebula/forma/HEAD/assets/readme_hero.png"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/wrong-nebula/forma",
+  "created_at": "2026-12-05T21:39:58+03:00"
+}

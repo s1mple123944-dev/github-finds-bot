@@ -1,0 +1,19 @@
+{
+  "repo": "gelenmedya/rustyfiles",
+  "url": "https://github.com/gelenmedya/rustyfiles",
+  "title": "rustyfiles — файловый менеджер, который не зависает",
+  "category": "app",
+  "text": "<b>📁 rustyfiles — файловый менеджер, который не зависает</b>\n\nЗамена Проводнику и Finder, написанная с нуля на Rust. Список файлов, иконки, превью и копирование работают вне потока окна — медленная сетевая папка или каталог на 100 000 файлов его не подвесят.\n\n<b>Что умеет:</b>\n• Вкладки, две панели и предпросмотр по Space, как Quick Look\n• Архивы открываются как обычные папки\n• Индекс имён для мгновенного поиска, массовое переименование и отмена действий\n• Свой движок копирования: в 17 раз быстрее Проводника на мелких файлах\n• Колонка статуса Git, цветные метки, сетевые папки и FTP\n\n💻 <b>Платформы:</b> Windows 11 (x64/ARM64) · macOS 26 (beta)\n⚡ <b>Установка:</b> скачать <code>rustyfiles-win-Setup.exe</code> или <code>rustyfiles-mac.dmg</code> из релизов\n⭐ 3.7k · Rust · MIT\n\n#приложения #windows #macos\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/gelenmedya/rustyfiles/HEAD/docs/readme/projects-light.png"
+    },
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/gelenmedya/rustyfiles/HEAD/docs/readme/cover.png"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/gelenmedya/rustyfiles",
+  "created_at": "2026-12-05T14:39:59+03:00"
+}

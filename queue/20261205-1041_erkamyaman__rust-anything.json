@@ -1,0 +1,10 @@
+{
+  "repo": "erkamyaman/rust-anything",
+  "url": "https://github.com/erkamyaman/rust-anything",
+  "title": "Rust Anything — порт приложения на Rust с проверкой поведения",
+  "category": "ai-skill",
+  "text": "<b>🦀 Rust Anything — порт приложения на Rust агентом, с доказательством</b>\n\nПорт готов, только когда Rust-версия отвечает на все записанные вызовы так же, как оригинал.\n\n<b>Что умеет:</b>\n• <code>analyze</code> и <code>profile</code> строят план: что портировать и что реально тормозит — без токенов\n• <code>go</code> берёт горячую функцию, записывает её поведение, отдаёт порт агенту и включает его, только если всё совпало\n• Целые CLI и серверы: Rust-«входная дверь» перед оригиналом, модули переезжают по одному, в конце — чистый Rust\n• Языки: TS/JS, Python, Go, Ruby, Java; проверено на Prettier, ESLint и libavutil из ffmpeg\n• Claude Code, Codex, Cursor, Gemini CLI, OpenCode и любой MCP-клиент; без телеметрии\n\n💻 <b>Платформы:</b> Windows · macOS · Linux\n⚡ <b>Установка:</b> <code>npm install -g rust-anything</code> (или brew / scoop / cargo), затем <code>rust-anything setup</code>\n⭐ 14.1k · Rust · MIT\n\n#ai #claudecode #rust\n\n🔗 {link}",
+  "media": [],
+  "fallback_image": "https://opengraph.githubassets.com/1/erkamyaman/rust-anything",
+  "created_at": "2026-12-05T10:41:36+03:00"
+}

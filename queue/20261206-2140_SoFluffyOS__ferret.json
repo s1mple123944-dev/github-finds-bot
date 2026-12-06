@@ -1,0 +1,15 @@
+{
+  "repo": "SoFluffyOS/ferret",
+  "url": "https://github.com/SoFluffyOS/ferret",
+  "title": "Ferret — телефон и компьютеры как одно целое",
+  "category": "cross-device",
+  "text": "<b>🦦 Ferret — телефон и компьютеры работают как одно целое</b>\n\nСкопировал на телефоне — нужно на ноутбуке, файл не на том устройстве, телефон звонит в другой комнате. Ferret решает это по домашнему Wi-Fi: без аккаунта, облака и телеметрии.\n\n<b>Что умеет:</b>\n• Файлы и целые папки: прогресс, проверка SHA-256, докачка после обрыва\n• Общий буфер обмена между устройствами\n• Уведомления, SMS и звонки с Android на компьютере — с ответом прямо оттуда\n• Экран телефона в окне на ПК и кнопка «найти телефон»\n• Шифрование end-to-end (Noise), устройства общаются напрямую; дружит с Quick Share и LocalSend\n\n💻 <b>Платформы:</b> Windows · macOS · Linux · Android · iOS (бета в TestFlight)\n⚡ <b>Установка:</b> скачать релиз для своей ОС, iPhone — по ссылке TestFlight из README\n⭐ 61 · Dart (Flutter) · GPL-3.0\n\n#crossdevice #буферобмена #opensource\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/SoFluffyOS/ferret/HEAD/docs/assets/readme/window-overview-dark.png"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/SoFluffyOS/ferret",
+  "created_at": "2026-12-06T21:40:12+03:00"
+}

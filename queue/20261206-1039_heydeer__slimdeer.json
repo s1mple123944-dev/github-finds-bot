@@ -1,0 +1,15 @@
+{
+  "repo": "heydeer/slimdeer",
+  "url": "https://github.com/heydeer/slimdeer",
+  "title": "slimdeer — сжатие картинок сильнее TinyPNG",
+  "category": "cli",
+  "text": "<b>🦌 slimdeer — сжимает картинки сильнее TinyPNG без потери вида</b>\n\nНикаких ползунков качества: для каждой картинки slimdeer сам ищет самый маленький файл, который по перцептивной оценке выглядит так же. Есть версия в браузере — файлы никуда не загружаются, всё сжимается на вашем устройстве.\n\n<b>Что умеет:</b>\n• PNG в среднем на 8–12% меньше, чем у TinyPNG, при том же качестве\n• JPEG через mozjpeg — на 13% меньше в сумме, чем у TinyPNG\n• Конвертирует в WebP и AVIF (AVIF на 22% меньше, чем у TinyPNG)\n• Анимированные PNG остаются анимированными\n• CLI: целые папки рекурсивно (<code>-r</code>), отчёт в JSON\n\n💻 <b>Платформы:</b> браузер — любое устройство (Windows · macOS · Linux · телефон); CLI — macOS/Linux через brew или сборка из исходников (cargo)\n⚡ <b>Установка:</b> <code>brew install heydeer/tap/slimdeer</code>\n⭐ 600 · Rust · MIT\n\n#cli #изображения #оптимизация\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/heydeer/slimdeer/HEAD/.github/slimdeer.png"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/heydeer/slimdeer",
+  "created_at": "2026-12-06T10:39:46+03:00"
+}

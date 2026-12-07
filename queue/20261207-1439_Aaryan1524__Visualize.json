@@ -1,0 +1,19 @@
+{
+  "repo": "Aaryan1524/Visualize",
+  "url": "https://github.com/Aaryan1524/Visualize",
+  "title": "Visualize — интерактивные 3D-объяснения с голосом",
+  "category": "ai-skill",
+  "text": "<b>🧠 Visualize — объяснит что угодно интерактивной 3D-схемой с голосом</b>\n\nСкилл для AI-агента: пишете одну строку вроде <code>/visualize explain how a jet engine works</code> — и получаете пошаговое визуальное объяснение, которое озвучивает голос, а читатель сам предсказывает и тренируется.\n\n<b>Что умеет:</b>\n• 3D-разрезы машин и устройств на WebGL: лопасти крутятся, воздух и выхлоп анимированы\n• Тактильные «приборы» в стиле Braun для алгоритмов и систем\n• Схема опирается на проверенную симуляцию и тестируется в headless Chrome\n• Результат перепроверяют два независимых ревьюера-агента\n• Светлая и тёмная темы\n\n💻 <b>Платформы:</b> Claude Code, Codex, Antigravity (любая ОС, нужен Node.js 24+)\n⚡ <b>Установка:</b> <code>git clone https://github.com/Aaryan1524/Visualize.git ~/.claude/skills/visualize &amp;&amp; cd ~/.claude/skills/visualize &amp;&amp; npm install</code>\n⭐ 1.2k · HTML · MIT\n\n#ai #skills #обучение\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "video",
+      "url": "https://github.com/Aaryan1524/Visualize/releases/download/v3.1.0/turbofan-studio-demo.mp4"
+    },
+    {
+      "type": "animation",
+      "url": "https://raw.githubusercontent.com/Aaryan1524/Visualize/HEAD/.github/assets/turbofan-studio.gif"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/Aaryan1524/Visualize",
+  "created_at": "2026-12-07T14:39:53+03:00"
+}

@@ -1,0 +1,19 @@
+{
+  "repo": "microsoft/FreeHand",
+  "url": "https://github.com/microsoft/FreeHand",
+  "title": "Freehand — ИИ-агент для кода от Microsoft Research",
+  "category": "dev-tool",
+  "text": "<b>🖐 Freehand — ИИ-агент для кода от Microsoft Research, который решает всё сам</b>\n\nВместо длинных промптов и 20+ готовых инструментов модель получает ~200 слов инструкции, один bash и счётчик ресурсов. По замерам авторов на пяти бенчмарках это обходит Codex, Claude Code и Gemini CLI — и выходит дешевле.\n\n<b>Что умеет:</b>\n• После каждого хода модель видит свой «счётчик»: контекст, токены, стоимость и время\n• Модель сама чистит свою историю вместо автосжатия\n• Терминал, браузер (<code>freehand web</code>) и десктоп-приложение (бета), откат хода, экспорт в HTML\n• Вход через ChatGPT Plus/Pro или ключи OpenAI, Anthropic, Azure, Vertex и любой OpenAI-совместимый API\n• Без телеметрии. Песочницы нет — чужой код запускайте в контейнере\n\n💻 <b>Платформы:</b> macOS · Linux · Windows через WSL2\n⚡ <b>Установка:</b> <code>pip install freehand-ai</code>\n⭐ 4k · Python · MIT\n\n#ai #coding_agent #cli\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "video",
+      "url": "https://github.com/user-attachments/assets/ed6a45ba-9923-444d-b872-0a55e5368f16"
+    },
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/microsoft/FreeHand/HEAD/docs/assets/readme-header-benchmarks.png"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/microsoft/FreeHand",
+  "created_at": "2026-12-07T10:40:25+03:00"
+}

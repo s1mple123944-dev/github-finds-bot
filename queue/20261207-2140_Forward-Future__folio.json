@@ -1,0 +1,19 @@
+{
+  "repo": "Forward-Future/folio",
+  "url": "https://github.com/Forward-Future/folio",
+  "title": "Folio — бесплатный PDF-ридер и редактор с AI",
+  "category": "app",
+  "text": "<b>📄 Folio — бесплатный PDF-ридер и редактор с AI</b>\n\nЛёгкая замена тяжёлым PDF-программам: читать, размечать, подписывать и спрашивать AI о документе — без аккаунта и подписки.\n\n<b>Что умеет:</b>\n• Цветные выделения с заметками, рисование пером, текст и подпись\n• OCR сканов прямо на устройстве — текст можно выделять и искать\n• Ask AI по документу: ChatGPT, Gemini, OpenRouter, Claude Code\n• Превращает веб-страницу в PDF для заметок\n• Тёмная тема, режим фокуса и история версий файла\n\n💻 <b>Платформы:</b> Windows · macOS · Linux\n⚡ <b>Установка:</b> Folio-Setup.exe / Folio-mac.dmg / AppImage и .deb из релизов\n⭐ 524 · TypeScript · MIT\n\n#app #pdf #windows #macos\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/Forward-Future/folio/HEAD/docs/screenshots/highlights-and-notes.png"
+    },
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/Forward-Future/folio/HEAD/docs/screenshots/search.png"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/Forward-Future/folio",
+  "created_at": "2026-12-07T21:40:41+03:00"
+}

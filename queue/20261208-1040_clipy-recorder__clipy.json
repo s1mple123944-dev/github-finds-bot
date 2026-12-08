@@ -1,0 +1,15 @@
+{
+  "repo": "clipy-recorder/clipy",
+  "url": "https://github.com/clipy-recorder/clipy",
+  "title": "Clipy — запись экрана для AI-агентов",
+  "category": "mcp",
+  "text": "<b>🎬 Clipy — запись экрана, которую понимает AI-агент</b>\n\nПроще показать баг, чем описывать его текстом. Записываете экран и голос — Clipy превращает запись в то, что прочитают и люди, и Claude Code, Codex или Cursor: расшифровку, ключевые моменты и скриншоты.\n\n<b>Что умеет:</b>\n• Пишет экран, камеру и голос, расшифровка — прямо на компьютере (Apple speech, Parakeet или Whisper)\n• Кнопка «Record with Clipy» и команда /record в Claude Code\n• video-to-markdown: YouTube, Loom или видеофайл → Markdown с текстом и кадрами\n• clipy-mcp — MCP-сервер записи экрана для любого MCP-клиента\n• Запись остаётся на вашем компьютере\n\n💻 <b>Платформы:</b> Windows · macOS · Linux, расширение для Chrome, iPhone и Android\n⚡ <b>Установка:</b> <code>npx @clipy/cli@latest setup claude</code> или приложение для Mac/Windows\n⭐ 2.1k · Rust · Apache-2.0\n\n#mcp #ai #скринрекордер\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/clipy-recorder/clipy/HEAD/.github/assets/bug-recording.png"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/clipy-recorder/clipy",
+  "created_at": "2026-12-08T10:40:15+03:00"
+}

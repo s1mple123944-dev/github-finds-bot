@@ -1,0 +1,15 @@
+{
+  "repo": "shaongitbd/doory",
+  "url": "https://github.com/shaongitbd/doory",
+  "title": "Doory — открытая альтернатива Canva",
+  "category": "self-hosted",
+  "text": "<b>🎨 Doory — открытая альтернатива Canva, которую можно поднять у себя</b>\n\nРедактор дизайна прямо в браузере: посты для соцсетей, сторис, постеры, слайды, резюме и визитки. Без платного плана, без рекламы и без обязательной регистрации.\n\n<b>Что умеет:</b>\n• Шаблоны или чистый лист, слои, сетки, несколько страниц в дизайне\n• Удаление фона прямо в браузере, апскейл 2×–4×, ~27 500 иконок\n• Анимации, переходы, музыка и звуки, запись озвучки\n• Совместная правка в реальном времени, комментарии, история версий\n• Экспорт в PNG, JPG, SVG, PDF, MP4, WebM и GIF; есть MCP-сервер для Claude и Cursor\n\n💻 <b>Платформы:</b> браузер — Windows · macOS · Linux; сервер — Docker\n⚡ <b>Установка:</b> <code>docker compose up -d --build</code>\n⭐ 3.2k · TypeScript · Attribution Assurance License\n\n#selfhosted #дизайн #canva\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "animation",
+      "url": "https://raw.githubusercontent.com/shaongitbd/doory/HEAD/.github/readme/demo.gif"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/shaongitbd/doory",
+  "created_at": "2026-12-08T14:40:34+03:00"
+}

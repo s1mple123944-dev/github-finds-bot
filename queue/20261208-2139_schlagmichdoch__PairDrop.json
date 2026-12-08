@@ -1,0 +1,10 @@
+{
+  "repo": "schlagmichdoch/PairDrop",
+  "url": "https://github.com/schlagmichdoch/PairDrop",
+  "title": "PairDrop — AirDrop в браузере для любых устройств",
+  "category": "cross-device",
+  "text": "<b>📲 PairDrop — AirDrop прямо в браузере, для любых устройств</b>\n\nНужно скинуть фото с iPhone на Windows-ноут или файл с Mac на Android? PairDrop открывается в браузере и передаёт файлы и текст напрямую между устройствами — без установки, регистрации и облака.\n\n<b>Что умеет:</b>\n• Фото, документы и текст peer-to-peer по локальной сети, фото — в оригинальном качестве\n• Сопряжение по 6-значному коду или QR: связанные устройства находят друг друга даже в разных сетях\n• Временные публичные комнаты для передачи через интернет\n• Отправка из меню «Поделиться» на iOS и Android, из контекстного меню Windows и из CLI\n• Ставится как PWA, можно поднять свой инстанс\n\n💻 <b>Платформы:</b> браузер — Windows · macOS · Linux · Android · iOS\n⚡ <b>Установка:</b> открыть pairdrop.net или свой сервер: Docker / Node.js\n⭐ 12k · JavaScript · GPL-3.0\n\n#crossdevice #файлы #selfhosted\n\n🔗 {link}",
+  "media": [],
+  "fallback_image": "https://opengraph.githubassets.com/1/schlagmichdoch/PairDrop",
+  "created_at": "2026-12-08T21:39:38+03:00"
+}

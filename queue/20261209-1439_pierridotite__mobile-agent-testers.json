@@ -1,0 +1,19 @@
+{
+  "repo": "pierridotite/mobile-agent-testers",
+  "url": "https://github.com/pierridotite/mobile-agent-testers",
+  "title": "Mobile Agent Testers — AI-тестировщики на 20 телефонах",
+  "category": "dev-tool",
+  "text": "<b>📱 Mobile Agent Testers — 20 AI-тестировщиков на 20 телефонах сразу</b>\n\nНе пишете UI-тесты? Здесь каждый тестер — агент Claude Code со своим iOS Simulator или Android-эмулятором на GitHub Actions: он проходит ваше приложение как новый пользователь и пишет баг-репорт со скриншотами.\n\n<b>Что умеет:</b>\n• Персоны: iPhone SE на шведском с самым крупным шрифтом, Pixel 7 на 200%, iPad на немецком, арабский справа налево\n• Проверяет одну фичу целиком, воспроизводит баг, сравнивает две версии или тестирует сайт на телефонах\n• Flutter, React Native, Expo, Kotlin, Swift, KMP, Capacitor, .NET MAUI\n• На LocalSend 20 телефонов нашли 46 багов за 69 минут и $4.62\n\n💻 <b>Платформы:</b> облако GitHub Actions, тестирует Android и iOS\n⚡ <b>Установка:</b> <code>gh repo create my-testers --public --template pierridotite/mobile-agent-testers --clone</code>\n⭐ 4.2k · Python · MIT\n\n#ai #claudecode #тестирование\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "video",
+      "url": "https://raw.githubusercontent.com/pierridotite/mobile-agent-testers/HEAD/assets/launch-video.mp4"
+    },
+    {
+      "type": "animation",
+      "url": "https://raw.githubusercontent.com/pierridotite/mobile-agent-testers/HEAD/assets/launch-video.gif"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/pierridotite/mobile-agent-testers",
+  "created_at": "2026-12-09T14:39:36+03:00"
+}

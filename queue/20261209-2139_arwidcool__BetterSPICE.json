@@ -1,0 +1,15 @@
+{
+  "repo": "arwidcool/BetterSPICE",
+  "url": "https://github.com/arwidcool/BetterSPICE",
+  "title": "BetterSPICE — симулятор электросхем в реальном времени",
+  "category": "app",
+  "text": "<b>⚡ BetterSPICE — симулятор электросхем, который считает прямо пока рисуешь</b>\n\nСобираете схему — и на проводах сразу видно напряжение, без ручного запуска расчёта. Пригодится всем, кто паяет, проектирует платы или учит электронику.\n\n<b>Что умеет:</b>\n• Живой режим + полные SPICE-анализы, совпадающие с ngspice\n• 160 784 SPICE-модели от 70+ производителей и 1 000 готовых примеров\n• Импорт схем из KiCad, EasyEDA, LTspice, Altium и Multisim\n• 17 калькуляторов: делитель, buck/boost, ширина дорожек и др.\n• MCP-сервер и CLI <code>bspice</code> — схему можно собирать с AI-агентом\n\n💻 <b>Платформы:</b> Windows · macOS (Apple Silicon) · Linux · браузер\n⚡ <b>Установка:</b> .exe / .dmg / .deb из релизов или сразу в браузере на app.bspicesim.com\n⭐ 610 · Rust · AGPL-3.0 + Commons Clause\n\n#электроника #приложения #mcp\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "animation",
+      "url": "https://raw.githubusercontent.com/arwidcool/BetterSPICE/HEAD/docs/readme/digital-buck.gif"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/arwidcool/BetterSPICE",
+  "created_at": "2026-12-09T21:39:44+03:00"
+}

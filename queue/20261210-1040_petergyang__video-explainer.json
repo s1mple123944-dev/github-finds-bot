@@ -1,0 +1,23 @@
+{
+  "repo": "petergyang/video-explainer",
+  "url": "https://github.com/petergyang/video-explainer",
+  "title": "Video Explainer — минутный ролик-объяснение по любой теме",
+  "category": "ai-skill",
+  "text": "<b>🎬 Video Explainer — минутный ролик-объяснение по любой теме</b>\n\nСкилл для AI-агента: даёте тему, документ, кодовую базу или ссылку — и получаете готовое видео-объяснение в 1080p с визуалом, озвучкой и субтитрами.\n\n<b>Что умеет:</b>\n• Три стиля: Motion, Illustrated (рисованный) и 3D-пролёты на Three.js\n• Озвучка бесплатно локальной моделью или через Gemini TTS, музыка и звуки синхронизируются с ключевыми словами\n• Субтитры слово в слово, вертикальный формат 9:16, режим ELI5\n• Агент проверяет факты, а второй агент ревьюит кадры — до черновика 10 автопроверок\n• Страница ревью: смотрите черновик и оставляете комментарии прямо к кадрам\n\n💻 <b>Платформы:</b> Claude Code, ChatGPT desktop и другие агенты (нужны Python 3.10+ и Node.js 22+)\n⚡ <b>Установка:</b> вставьте агенту <code>Install the /video-explainer skill globally from https://github.com/petergyang/video-explainer</code>\n⭐ 833 · Python · MIT\n\n#ai #skills #видео\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "video",
+      "url": "https://github.com/user-attachments/assets/bdcc1496-7e1d-4956-844c-dab2d64c10b5"
+    },
+    {
+      "type": "video",
+      "url": "https://github.com/user-attachments/assets/9f5af6b1-1698-420e-9c82-cc5fdcdd3133"
+    },
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/petergyang/video-explainer/HEAD/assets/review-light.jpg"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/petergyang/video-explainer",
+  "created_at": "2026-12-10T10:40:04+03:00"
+}

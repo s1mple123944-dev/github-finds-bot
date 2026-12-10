@@ -11,5 +11,7 @@
     }
   ],
   "fallback_image": "https://opengraph.githubassets.com/1/opensetlabs/openset-llm",
-  "created_at": "2026-12-10T21:39:49.209697+03:00"
+  "created_at": "2026-12-10T21:39:49.209697+03:00",
+  "sent_at": "2026-12-10T18:40:01",
+  "message_id": 54
 }

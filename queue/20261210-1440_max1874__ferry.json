@@ -1,0 +1,19 @@
+{
+  "repo": "max1874/ferry",
+  "url": "https://github.com/max1874/ferry",
+  "title": "Ferry — общий чат для всех своих устройств",
+  "category": "cross-device",
+  "text": "<b>⛴ Ferry — общий чат для всех своих устройств</b>\n\nСкинуть файл, фото или ссылку с телефона на ПК без облака и мессенджеров: Ferry — self-hosted «чат с самим собой» в домашней сети. История и оригиналы файлов остаются на вашем сервере, аккаунт не нужен.\n\n<b>Что умеет:</b>\n• Текст и ссылки: правка, ответы, массовое удаление\n• Файлы и фото с предпросмотром, оригинал байт в байт\n• Поиск, избранное, теги, фильтры и общие ленты\n• Темы, блокировка приложения, уведомления\n• Экспорт ленты вместе с вложениями\n\n💻 <b>Платформы:</b> сервер в Docker · клиент — любой браузер, плюс приложения для iOS (App Store) и Android (APK)\n⚡ <b>Установка:</b> скачать Compose-архив из релиза, затем <code>docker compose up -d</code> и открыть адрес на телефоне по QR-коду\n⭐ 50 · Go · MIT\n\n#crossdevice #selfhosted #файлы\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "animation",
+      "url": "https://raw.githubusercontent.com/max1874/ferry/HEAD/docs/demo.en.gif"
+    },
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/max1874/ferry/HEAD/docs/images/features/showcase-desktop-dark.png"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/max1874/ferry",
+  "created_at": "2026-12-10T14:40:38+03:00"
+}

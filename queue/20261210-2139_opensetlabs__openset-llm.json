@@ -1,0 +1,15 @@
+{
+  "repo": "opensetlabs/openset-llm",
+  "url": "https://github.com/opensetlabs/openset-llm",
+  "title": "openset-llm — быстрая локальная LLM на CPU",
+  "category": "self-hosted",
+  "text": "<b>🧠 openset-llm — быстрая локальная нейросеть без видеокарты</b>\n\nЗапускает LLM на обычном процессоре и 8 ГБ памяти — и поднимает OpenAI-совместимый сервер, к которому можно подключить свои скрипты и агентов.\n\n<b>Что умеет:</b>\n• Модель 27B — 17–20 токенов/с, 9B — 41–44 токена/с на 8 vCPU / 8 ГБ, без GPU\n• По тестам авторов в 3–4 раза быстрее следующего движка на той же машине\n• Одна команда ставит готовый движок, качает модель и открывает страницу чата\n• Работает с OpenAI SDK, coding-агентами и Open WebUI\n\n💻 <b>Платформы:</b> Linux x86-64 (AVX2/AVX-512) · Windows через WSL2 · Docker; macOS на Apple Silicon в работе\n⚡ <b>Установка:</b> <code>curl -fsSL https://raw.githubusercontent.com/opensetlabs/openset-llm/main/get.sh | bash</code>\n⭐ 3.6k · Python · MIT\n\n#AI #LocalLLM #selfhosted\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "animation",
+      "url": "https://raw.githubusercontent.com/opensetlabs/openset-llm/HEAD/docs/race.gif"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/opensetlabs/openset-llm",
+  "created_at": "2026-12-10T21:39:49.209697+03:00"
+}

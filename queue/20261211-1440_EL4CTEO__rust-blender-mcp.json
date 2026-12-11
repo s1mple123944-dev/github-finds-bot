@@ -1,0 +1,15 @@
+{
+  "repo": "EL4CTEO/rust-blender-mcp",
+  "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+  "title": "rust-blender-mcp — быстрый MCP-сервер для Blender",
+  "category": "mcp",
+  "text": "<b>🧊 rust-blender-mcp — быстрый мост между AI-агентом и Blender</b>\n\nMCP-сервер на Rust, через который Claude Code и другие агенты моделируют, текстурируют и рендерят прямо в Blender. Замена mcp-for-blender: запуск за 19 мс вместо 1 с, 100 объектов — за 0,44 с вместо 5,5 с.\n\n<b>Что умеет:</b>\n• 21 типизированный инструмент: моделирование, материалы, UV, запекание, анимация, рендер, экспорт\n• <code>batch</code> — до 200 действий за один вызов, всё или ничего\n• Каждое изменение — один шаг отмены, дифф сцены в ответе и откат при ошибке\n• Ассеты Poly Haven, замеры и проверка мешей\n• Python под защитной политикой или полностью выключен (<code>--exec off</code>)\n\n💻 <b>Платформы:</b> Windows · macOS · Linux, Blender 4.2+\n⚡ <b>Установка:</b> <code>npm i -g @el4cteo/rust-blender-mcp</code>, затем <code>rust-blender-mcp install</code>\n⭐ 1.2k · Rust · Apache-2.0\n\n#mcp #blender #ai\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "animation",
+      "url": "https://raw.githubusercontent.com/EL4CTEO/rust-blender-mcp/main/docs/speed.gif"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/EL4CTEO/rust-blender-mcp",
+  "created_at": "2026-12-11T14:40:34+03:00"
+}

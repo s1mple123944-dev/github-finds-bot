@@ -1,0 +1,15 @@
+{
+  "repo": "4yk5/Ghostman",
+  "url": "https://github.com/4yk5/Ghostman",
+  "title": "Ghostman — Postman прямо в терминале",
+  "category": "cli",
+  "text": "<b>👻 Ghostman — Postman прямо в терминале</b>\n\nЛёгкий API-клиент и инспектор вебхуков: без аккаунтов, облака и Electron. Стартует за ~150 мс и занимает ~30 МБ памяти — для тех, кто устал ждать, пока прогрузится Postman.\n\n<b>Что умеет:</b>\n• GET, POST, PUT, DELETE и PATCH, всё с клавиатуры: <code>Ctrl+S</code> — отправить, <code>Ctrl+K</code> — сохранить\n• Задержка DNS и TTFB, статус и размер ответа, подсветка JSON\n• Встроенный сервер вебхуков на порту 9090 — ловит колбэки Stripe, GitHub, Shopify без ngrok\n• Коллекции хранятся локально в <code>~/.ghostman/</code> в JSON/YAML — их можно коммитить в Git\n• Окружения и переключатель проверки TLS\n\n💻 <b>Платформы:</b> Windows · macOS · Linux (Python 3.10+)\n⚡ <b>Установка:</b> <code>pip install ghostman</code>, затем <code>ghostman</code>\n⭐ 196 · Python · MIT\n\n#cli #devtools #api\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/4yk5/Ghostman/HEAD/assets/ghostman-preview.png"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/4yk5/Ghostman",
+  "created_at": "2026-12-12T10:42:10+03:00"
+}

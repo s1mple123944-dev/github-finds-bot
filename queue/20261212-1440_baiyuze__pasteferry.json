@@ -1,0 +1,19 @@
+{
+  "repo": "baiyuze/pasteferry",
+  "url": "https://github.com/baiyuze/pasteferry",
+  "title": "PasteFerry — общий буфер обмена между Mac, Windows и телефоном",
+  "category": "cross-device",
+  "text": "<b>⛴ PasteFerry — общий буфер обмена между Mac, Windows и телефоном</b>\n\nСкопировал на одном компьютере — вставил на другом. Без общего Apple ID и облака: устройства один раз связываются кодом и дальше общаются напрямую.\n\n<b>Что умеет:</b>\n• Синхронизация буфера и история с поиском по <code>Alt+V</code> (<code>⌥V</code> на Mac)\n• Передача файлов: в локальной сети — без сервера, на полной скорости\n• Между разными сетями — P2P через пробивку NAT, зашифрованный релей только как запасной вариант\n• Сквозное шифрование и проверка отпечатков при сопряжении\n• Избранное, отправка из контекстного меню, свой сервер по желанию\n\n💻 <b>Платформы:</b> Windows · macOS · Linux + приложение для Android; iPhone и любой телефон — через веб-страницу в той же сети\n⚡ <b>Установка:</b> .exe / .dmg / .deb в релизах или <code>brew install --cask baiyuze/tap/pasteferry</code>\n⭐ 220 · Dart · AGPL-3.0\n\n#crossdevice #буфер_обмена #airdrop\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "animation",
+      "url": "https://raw.githubusercontent.com/baiyuze/pasteferry/HEAD/docs/assets/product-demo.gif"
+    },
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/baiyuze/pasteferry/HEAD/docs/assets/screenshots/en/hover-dark.png"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/baiyuze/pasteferry",
+  "created_at": "2026-12-12T14:40:15.448477+03:00"
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "TixXin/Fuyu",
+  "url": "https://github.com/TixXin/Fuyu",
+  "title": "Fuyu — динамический остров для Windows и macOS",
+  "category": "app",
+  "text": "<b>🏝 Fuyu — «динамический остров» для Windows и macOS</b>\n\nЗадачи, буфер обмена, сообщения, музыка и статус ИИ-агентов собраны в маленьком острове у верхнего края экрана. Когда в фоне что-то происходит, остров сам даст знать — не нужно держать десяток окон.\n\n<b>Что умеет:</b>\n• Сообщения из Telegram, Discord, WhatsApp и почты: письма можно читать и отвечать прямо на острове\n• Музыка: управление плеером, звуковая волна и синхронный текст песни\n• 21 ИИ-агент (Claude Code, Codex, Cursor…): статус, лимиты, одобрение команд в один клик\n• Ушли от компьютера — запросы агентов прилетят на телефон через Telegram или Discord\n• Задачи на день, история буфера обмена, перевод и плагины\n\n💻 <b>Платформы:</b> Windows · macOS (Apple silicon)\n⚡ <b>Установка:</b> скачать релиз для Windows или macOS, либо из Microsoft Store\n⭐ 594 · TypeScript (Rust/Tauri) · AGPL-3.0\n\n#приложение #windows #macos\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "video",
+      "url": "https://github.com/TixXin/fuyu/releases/download/media-assets/promo-001-one-island-en.mp4"
+    },
+    {
+      "type": "animation",
+      "url": "https://raw.githubusercontent.com/TixXin/Fuyu/HEAD/docs/assets/readme/tour-en.gif"
+    },
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/TixXin/Fuyu/HEAD/docs/assets/readme/messages-en.webp"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/TixXin/Fuyu",
+  "created_at": "2026-12-12T21:39:50+03:00"
+}

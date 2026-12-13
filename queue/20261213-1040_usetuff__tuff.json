@@ -1,0 +1,15 @@
+{
+  "repo": "usetuff/tuff",
+  "url": "https://github.com/usetuff/tuff",
+  "title": "Tuff — self-hosted альтернатива Linear/Asana для команды и AI-агентов",
+  "category": "self-hosted",
+  "text": "<b>🗂 Tuff — свой Linear/Asana на собственном сервере, где задачи берут и люди, и AI-агенты</b>\n\nЗадачи, документы и чат команды в одном месте — без лимитов на людей и проекты. Агенты подключаются по MCP и берут задачи наравне со всеми.\n\n<b>Что умеет:</b>\n• Проекты: задачи списком и доской, чат, файлы и документы, объявления, лента активности\n• Таймлайн задач с дедлайнами\n• Подключение Claude Code, Codex, Cursor и любого MCP-клиента — с заданными правами\n• Связь с GitHub: PR и проверки видны прямо в задаче и двигают её\n• Поиск по ⌘K, push-уведомления, установка как приложение\n\n💻 <b>Платформы:</b> браузер — любое устройство (ПК и телефон, ставится как приложение); сервер — Docker\n⚡ <b>Установка:</b> <code>git clone https://github.com/usetuff/tuff.git &amp;&amp; cd tuff &amp;&amp; scripts/setup.sh --try</code>\n⭐ 341 · TypeScript · AGPL-3.0\n\n#selfhosted #таскменеджер #AI\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/usetuff/tuff/HEAD/docs/readme/tasks-light.webp"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/usetuff/tuff",
+  "created_at": "2026-12-13T10:40:56+03:00"
+}

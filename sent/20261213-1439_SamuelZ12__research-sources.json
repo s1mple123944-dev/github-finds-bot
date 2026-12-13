@@ -6,5 +6,7 @@
   "text": "<b>🔎 research-sources — глаза AI-агента там, куда не достаёт веб-поиск</b>\n\nВеб-поиск плохо видит X, Reddit, Hacker News и YouTube. <code>rsrc</code> — CLI и скилл, которые дают агенту читать эти сайты и получать чистый JSON.\n\n<b>Что умеет:</b>\n• X, Reddit, Hacker News, YouTube и ещё пять источников, включая Instagram, TikTok и RedNote\n• Каждая команда выдаёт JSON: текст, автор, дата и вовлечённость\n• Без API-ключей: свой вход нужен только для поиска по X, Reddit, TikTok и RedNote\n• Честный: стена логина, CAPTCHA или не тот пост — это ошибка, а не результат\n• Готовый скилл для агента: <code>npx skills add SamuelZ12/research-sources</code>\n\n💻 <b>Платформы:</b> Windows · macOS · Linux (CLI на Python)\n⚡ <b>Установка:</b> <code>uv tool install research-sources</code>\n⭐ 800 · Python · MIT\n\n#AI #агенты #CLI\n\n🔗 {link}",
   "media": [],
   "fallback_image": "https://opengraph.githubassets.com/1/SamuelZ12/research-sources",
-  "created_at": "2026-12-13T14:39:00+03:00"
+  "created_at": "2026-12-13T14:39:00+03:00",
+  "sent_at": "2026-12-13T11:39:26",
+  "message_id": 62
 }

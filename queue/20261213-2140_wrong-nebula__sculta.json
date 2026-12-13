@@ -1,0 +1,19 @@
+{
+  "repo": "wrong-nebula/sculta",
+  "url": "https://github.com/wrong-nebula/sculta",
+  "title": "Sculta — 3D-моделирование для AI-агентов вместо headless Blender",
+  "category": "mcp",
+  "text": "<b>🧊 Sculta — 3D-моделирование для AI-агентов вместо headless Blender</b>\n\nАгенту трудно строить 3D через bpy: Blender весит почти гигабайт, а модели ломаются. Sculta — движок на чистом Rust весом ~1.2 МБ: агент описывает деталь парой строк и получает целую, «водонепроницаемую» модель.\n\n<b>Что умеет:</b>\n• MCP-сервер, CLI и Agent Skills — подключается к Claude Code и другим агентам\n• Булевы операции, фаски, оболочки, резьба, лофт, 3D-текст\n• Рендер детали с 4 ракурсов в PNG без видеокарты и чертежи в SVG\n• Экспорт в .glb, .step, .3mf, .stl, .obj, импорт .glb/.obj/.stl\n• Проверка геометрии: пересечения, зазоры, толщина стенок\n\n💻 <b>Платформы:</b> Windows · macOS · Linux (npm/WASM), браузер и serverless\n⚡ <b>Установка:</b> <code>npm install sculta-3d</code>, MCP: <code>npx -p sculta-3d sculta-mcp</code>\n⭐ 23k · Rust · GPL-3.0\n\n#mcp #ai #3d\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/wrong-nebula/sculta/HEAD/assets/readme_hero.png"
+    },
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/wrong-nebula/sculta/HEAD/assets/readme_quad_views.png"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/wrong-nebula/sculta",
+  "created_at": "2026-12-13T21:40:30+03:00"
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "t8y2/motty",
+  "url": "https://github.com/t8y2/motty",
+  "title": "Motty — SSH, SFTP, туннели и удалённый рабочий стол в одном окне",
+  "category": "dev-tool",
+  "text": "<b>🖥 Motty — SSH, SFTP, туннели и удалённый рабочий стол в одном окне</b>\n\nНативный SSH-клиент на Go без webview: терминал, файлы, туннели, экран сервера и AI-помощник в одном окне — без отдельных программ для файлов и удалённого стола.\n\n<b>Что умеет:</b>\n• SFTP-панель: мультивыбор, рекурсивная загрузка, очередь передач с докачкой\n• Проброс портов в виде таблицы правил\n• VNC и RDP, в том числе через SSH-хост, если сервер слушает только loopback\n• Список хостов с группами, тегами и цветами, монитор ресурсов рядом с терминалом\n• AI: режим Ask отвечает с учётом терминала, Agent запускает команды с оценкой риска и подтверждением; есть опциональный MCP-сервер\n\n💻 <b>Платформы:</b> Windows · macOS · Linux\n⚡ <b>Установка:</b> <code>brew install --cask motty</code> на macOS, scoop или .exe на Windows\n⭐ 4.1k · Go · Apache-2.0\n\n#ssh #devtools #windows #macos\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/t8y2/motty/HEAD/assets/readme-hero.png"
+    },
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/t8y2/motty/HEAD/assets/readme-desktop.png"
+    },
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/t8y2/motty/HEAD/assets/readme-monitor.png"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/t8y2/motty",
+  "created_at": "2026-12-14T10:40:44+03:00"
+}

@@ -1,0 +1,19 @@
+{
+  "repo": "zrdep/chegou",
+  "url": "https://github.com/zrdep/chegou",
+  "title": "chegou — файлы между телефоном и ПК одной командой",
+  "category": "cross-device",
+  "text": "<b>📲 chegou — файлы между телефоном и ПК одной командой</b>\n\nНужно быстро перекинуть фото с телефона на компьютер или файл обратно? Запускаешь <code>npx chegou</code>, сканируешь QR — и всё, на телефон ничего ставить не надо, страница открывается в браузере.\n\n<b>Что умеет:</b>\n• Фото, видео и файлы с телефона — сразу в папку на ПК\n• С ПК на телефон — файлы, папки, текст и ссылки (можно просто перетащить в окно терминала)\n• Снять фото или видео камерой телефона — и оно уже на компьютере\n• Доступ только по токену из QR, после Ctrl+C ничего не остаётся запущенным\n• Режим <code>--relay</code> через Cloudflare: работает, даже если телефон на мобильном интернете (до 100 МБ на файл)\n\n💻 <b>Платформы:</b> Windows · macOS · Linux (Node.js 20.19+) + любой телефон — Android и iPhone через браузер\n⚡ <b>Установка:</b> <code>npx chegou</code> или <code>npm install -g chegou</code>\n⭐ 54 · JavaScript · MIT\n\n#crossdevice #передача_файлов #cli\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "animation",
+      "url": "https://raw.githubusercontent.com/zrdep/chegou/HEAD/docs/en/demo.gif"
+    },
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/zrdep/chegou/HEAD/docs/en/phone.png"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/zrdep/chegou",
+  "created_at": "2026-12-14T14:38:31.761256+03:00"
+}

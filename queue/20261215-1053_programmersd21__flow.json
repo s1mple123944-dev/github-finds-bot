@@ -1,0 +1,15 @@
+{
+  "repo": "programmersd21/flow",
+  "url": "https://github.com/programmersd21/flow",
+  "title": "flow — живой график интернет-трафика в терминале",
+  "category": "cli",
+  "text": "<b>🌊 flow — живой график интернет-трафика в терминале</b>\n\nИнтернет тормозит или что-то втихую качает? flow рисует трафик «волной»: загрузка сверху, отдача снизу, рядом крупно — текущая скорость, пики и итог за день.\n\n<b>Что умеет:</b>\n• показывает историю за 1, 5, 15 минут, час или сутки\n• клавиша <code>n</code> — какие процессы держат больше всего соединений, <code>l</code> — открытые порты с поиском\n• замеряет задержку до выбранных серверов (по желанию)\n• 21 тема оформления, можно добавить свою\n• отдаёт данные в JSON и одной строкой для tmux\n\nОдин файл, без фоновых служб и телеметрии.\n\n💻 <b>Платформы:</b> Windows · macOS · Linux\n⚡ <b>Установка:</b> архив из релизов под свою ОС или <code>go install github.com/programmersd21/flow/cmd/flow@latest</code>\n⭐ 610+ · Go · MIT\n\n#cli #сеть #терминал\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "animation",
+      "url": "https://raw.githubusercontent.com/programmersd21/flow/HEAD/assets/demo.gif"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/programmersd21/flow",
+  "created_at": "2026-12-15T10:53:16+03:00"
+}

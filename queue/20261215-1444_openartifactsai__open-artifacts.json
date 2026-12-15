@@ -1,0 +1,15 @@
+{
+  "repo": "openartifactsai/open-artifacts",
+  "url": "https://github.com/openartifactsai/open-artifacts",
+  "title": "Open Artifacts — презентации, таблицы и ролики из AI-агента",
+  "category": "ai-skill",
+  "text": "<b>🎨 Open Artifacts — презентации, таблицы и ролики из твоего AI-агента</b>\n\nПросишь Claude Code, Codex или Cursor сделать презентацию и получаешь страницу с редактором. Всё работает на твоём компьютере, без аккаунта и привязки к одной модели.\n\n<b>Что умеет:</b>\n• 9 типов: слайды, дизайн, дизайн-система, доска, таблицы, дашборды, документы, анимация, HTML-страницы\n• Всё можно править руками\n• Оставляешь комментарии, и «Send to agent» отправляет их агенту\n• Экспорт: PDF и PPTX, XLSX, Word, MP4 и GIF\n• Можно поднять свой сайт и работать вместе с другими\n\n💻 <b>Платформы:</b> приложение для macOS (Apple Silicon) и Windows x64, плюс плагины для агентов\n⚡ <b>Установка в Claude Code:</b>\n<code>claude plugin marketplace add openartifactsai/open-artifacts-claude-code</code>\n<code>claude plugin install open-artifacts@open-artifacts</code>\n⭐ 1.6k · TypeScript · Apache-2.0\n\n#ai #claudecode #selfhosted\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "video",
+      "url": "https://github.com/user-attachments/assets/148727c2-e51a-433f-9aca-7b6c47f178c7"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/openartifactsai/open-artifacts",
+  "created_at": "2026-12-15T14:44:20.362433+03:00"
+}

@@ -1,0 +1,19 @@
+{
+  "repo": "NathanP278/openCalory",
+  "url": "https://github.com/NathanP278/openCalory",
+  "title": "openCalory — бесплатный офлайн-счётчик калорий и БЖУ",
+  "category": "self-hosted",
+  "text": "<b>🥗 openCalory — счётчик калорий и БЖУ без подписки и регистрации</b>\n\nСканер штрихкодов, свои цели и экспорт в трекерах питания часто прячут за подпиской. Здесь всё бесплатно, работает офлайн, а данные хранятся у тебя.\n\n<b>Что умеет:</b>\n• База на 130 000+ продуктов — поиск прямо на устройстве, даже без сети\n• Сканер штрихкодов через камеру, свои рецепты и продукты\n• Калории, БЖУ и микронутриенты, тренд веса и расчёт реального расхода калорий\n• По желанию — разбор фото еды через AI со своим ключом или локальной Ollama\n• Экспорт в JSON и CSV, синхронизация через свой сервер\n\n💻 <b>Платформы:</b> браузер — любое устройство; ставится как приложение на iOS, Android и ПК\n⚡ <b>Установка:</b> открыть opencalory.vercel.app или поднять у себя: клонировать репозиторий и <code>docker compose up -d --build</code>\n⭐ 297 · TypeScript · MIT\n\n#selfhosted #PWA #здоровье\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/NathanP278/openCalory/HEAD/docs/images/home-desktop.png"
+    },
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/NathanP278/openCalory/HEAD/docs/images/trends-desktop.png"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/NathanP278/openCalory",
+  "created_at": "2026-12-15T21:48:30+03:00"
+}

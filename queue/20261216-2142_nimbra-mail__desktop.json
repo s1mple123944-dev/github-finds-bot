@@ -1,0 +1,15 @@
+{
+  "repo": "nimbra-mail/desktop",
+  "url": "https://github.com/nimbra-mail/desktop",
+  "title": "Nimbra — быстрая почта без Electron",
+  "category": "app",
+  "text": "<b>📬 Nimbra — быстрая почта без Electron</b>\n\nНативный почтовый клиент на Rust: собирает все ящики в одно окно и управляется с клавиатуры. Пригодится, если веб-почта тормозит, а аккаунтов накопилось несколько.\n\n<b>Что умеет:</b>\n• Gmail, Outlook / Microsoft 365, IMAP и JMAP в общем инбоксе с единым поиском\n• Действие — одна клавиша: <code>E</code> готово, <code>H</code> отложить, <code>R</code> ответить\n• Отложенная отправка, отмена отправки и напоминания\n• Письма хранятся на компьютере в зашифрованном виде и доступны офлайн\n• Подключается к Claude, Cursor и другим MCP-приложениям — по умолчанию выключено\n\n💻 <b>Платформы:</b> Windows 10/11 · macOS 12+ · Linux\n⚡ <b>Установка:</b> <code>brew install --cask nimbra-mail/tap/nimbra</code> или <code>Nimbra-Setup.exe</code> из релиза\nℹ️ Gmail пока подключается через пароль приложения\n⭐ 1k · Rust · MIT\n\n#email #desktop #opensource\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/nimbra-mail/desktop/HEAD/.github/assets/showcase-dark.png"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/nimbra-mail/desktop",
+  "created_at": "2026-12-16T21:42:52.182815+03:00"
+}

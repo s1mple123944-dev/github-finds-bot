@@ -11,5 +11,7 @@
     }
   ],
   "fallback_image": "https://opengraph.githubassets.com/1/nimbra-mail/desktop",
-  "created_at": "2026-12-16T21:42:52.182815+03:00"
+  "created_at": "2026-12-16T21:42:52.182815+03:00",
+  "sent_at": "2026-12-16T18:43:04",
+  "message_id": 72
 }

@@ -1,0 +1,19 @@
+{
+  "repo": "howznguyen/nookdeck",
+  "url": "https://github.com/howznguyen/nookdeck",
+  "title": "Nookdeck — старый телефон вместо Stream Deck",
+  "category": "cross-device",
+  "text": "<b>🎛 Nookdeck — старый телефон вместо Stream Deck</b>\n\nТелефон или планшет, который пылится в ящике, становится сенсорным пультом и дашбордом для компьютера. На телефон ничего не ставится: панель открывается в браузере по Wi-Fi, без аккаунта и облака.\n\n<b>Что умеет:</b>\n• Кнопки: приложения, сайты, сочетания клавиш, макросы, громкость, скриншоты\n• Виджеты: CPU и память, погода, часы, текущий трек\n• Лимиты Claude и Codex, ответы на запросы Claude Code прямо с телефона\n• Свет, климат и датчики Home Assistant\n• 15 тем, плагины (OBS, Pomodoro) и раскладка перетаскиванием\n\n💻 <b>Платформы:</b> macOS 13+ · Windows 10/11 и Linux (пока экспериментально) + любой iPhone, iPad или Android\n⚡ <b>Установка:</b> .dmg / .exe из релизов → «Pair a phone…» → скан QR. Сборки без подписи, ОС может предупредить\n⭐ 133 · TypeScript · MIT\n\n#crossdevice #streamdeck #продуктивность\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "animation",
+      "url": "https://raw.githubusercontent.com/howznguyen/nookdeck/HEAD/docs/images/demo.gif"
+    },
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/howznguyen/nookdeck/HEAD/docs/images/themes-grid.png"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/howznguyen/nookdeck",
+  "created_at": "2026-12-16T14:41:14.946121+03:00"
+}

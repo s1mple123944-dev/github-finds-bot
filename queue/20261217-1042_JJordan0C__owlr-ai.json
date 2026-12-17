@@ -1,0 +1,15 @@
+{
+  "repo": "JJordan0C/owlr-ai",
+  "url": "https://github.com/JJordan0C/owlr-ai",
+  "title": "owlr — смотри вживую, как AI-агент правит твой код",
+  "category": "dev-tool",
+  "text": "<b>🦉 owlr — смотри вживую, как AI-агент правит твой код</b>\n\nClaude Code и Codex меняют файлы быстро, и уследить за ними трудно. Расширение owlr открывает каждый изменённый файл в VS Code и проигрывает правку на глазах.\n\n<b>Что умеет:</b>\n• Повтор правок с курсором, подписанным именем агента: пауза, ускорение, переход к результату\n• С Claude Code текст виден ещё до сохранения файла\n• Один запрос — одна группа изменений со ссылкой на коммит, куда они попали\n• <code>owlr run</code> показывает команды агента в видимой вкладке терминала\n• Всё локально: расширение не делает внешних сетевых запросов\n\n💻 <b>Платформы:</b> Windows x64 · macOS · Linux (VS Code, Cursor, Windsurf, VSCodium)\n⚡ <b>Установка:</b> owlr из VS Code Marketplace или Open VSX, затем «Install &amp; Set Up Agents»\n⭐ 750+ · Rust · MIT\n\n#devtools #claudecode #vscode\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "animation",
+      "url": "https://raw.githubusercontent.com/JJordan0C/owlr-ai/HEAD/docs/demo.gif"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/JJordan0C/owlr-ai",
+  "created_at": "2026-12-17T10:42:32+03:00"
+}

@@ -1,0 +1,19 @@
+{
+  "repo": "brianlee0113/hire-your-mck",
+  "url": "https://github.com/brianlee0113/hire-your-mck",
+  "title": "hire-your-mck — презентации в стиле консалтинга",
+  "category": "ai-skill",
+  "text": "<b>📊 hire-your-mck — презентации в стиле консалтинга из короткого брифа</b>\n\nКрасивые слайды ИИ делает легко, а вот логика хромает и цифры непонятно откуда. Этот скилл для Claude начинает с вывода, выстраивает под него историю и сам ищет данные для каждого слайда. Автор — бывший консультант McKinsey (с компанией проект не связан).\n\n<b>Что умеет:</b>\n• Заголовок каждого слайда — тезис, который слайд доказывает\n• Настоящий PowerPoint: графики и текст можно править\n• Отдельный Excel с источниками: значение, ссылка, цитата, формула\n• Нет источника — на слайде будет «?», а не выдуманная цифра\n• 7 тем оформления\n\n💻 <b>Платформы:</b> Claude Code; для Cursor, Codex и других — через <code>npx skills add</code>\n⚡ <b>Установка:</b> <code>claude plugin install hire-your-mck --marketplace brianlee0113/hire-your-mck</code>\n⭐ 1.5k · Python · MIT\n\n#ai #скиллы #презентации\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "animation",
+      "url": "https://raw.githubusercontent.com/brianlee0113/hire-your-mck/HEAD/docs/readme/demo.gif"
+    },
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/brianlee0113/hire-your-mck/HEAD/docs/readme/storyline.png"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/brianlee0113/hire-your-mck",
+  "created_at": "2026-12-17T21:41:26+03:00"
+}

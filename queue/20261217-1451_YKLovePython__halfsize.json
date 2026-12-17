@@ -1,0 +1,15 @@
+{
+  "repo": "YKLovePython/halfsize",
+  "url": "https://github.com/YKLovePython/halfsize",
+  "title": "halfsize — сжатие видео под нужный размер",
+  "category": "cli",
+  "text": "<b>🎬 halfsize — сожмёт видео ровно под нужный размер</b>\n\nВидео не лезет в мессенджер или письмо, и приходится наугад крутить битрейт в редакторе. Здесь пишешь, сколько мегабайт нужно, а битрейт и разрешение программа подберёт сама.\n\n<b>Что умеет:</b>\n• Точный лимит (<code>--to 25mb</code>) или готовый пресет: <code>--for discord</code>\n• Несколько файлов за один запуск\n• Показывает, насколько просело качество (VMAF и SSIM)\n• Работает локально, видео никуда не загружается\n• Не любишь терминал — <code>npx halfsize --web</code> откроет веб-интерфейс, а на Windows есть пункт в меню правой кнопки\n\nПример из README: 23,2 МБ → 1,99 МБ.\n\n💻 <b>Платформы:</b> Windows · macOS · Linux\n⚡ <b>Установка:</b> <code>npm install -g halfsize</code> (Node.js 18+), для Windows есть .exe без Node\n⭐ 162 · JavaScript · MIT\n\n#cli #видео #утилиты\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/YKLovePython/halfsize/main/docs/screenshot.webp"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/YKLovePython/halfsize",
+  "created_at": "2026-12-17T14:51:43+03:00"
+}

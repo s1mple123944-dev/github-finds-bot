@@ -1,0 +1,15 @@
+{
+  "repo": "ShazanZaidii/AirBridge",
+  "url": "https://github.com/ShazanZaidii/AirBridge",
+  "title": "AirBridge — AirDrop, общий буфер и Phone Link для всех устройств",
+  "category": "cross-device",
+  "text": "<b>🌉 AirBridge — AirDrop, общий буфер и Phone Link для всех устройств</b>\n\nСвязывает Android, iPhone, Windows, Mac и Linux в одну систему. Без облака и аккаунта — напрямую по вашему Wi-Fi.\n\n<b>Что умеет:</b>\n• Общий буфер: текст, картинки и файлы — копируешь тут, вставляешь там\n• Файлы любого размера: просто перетащи за край экрана на соседний\n• Одна мышь и клавиатура на все ПК и Android, телефон — как тачпад\n• Звонки и уведомления на компьютере: ответить, написать, смахнуть\n• Экран Android в окне на ПК и наоборот; Touch ID на Mac разблокирует Android\n\nТрафик шифруется. iPhone пока умеет меньше остальных.\n\n💻 <b>Платформы:</b> Windows · macOS 26.1+ (Apple silicon) · Linux · Android · iOS (IPA через AltStore/Sideloadly)\n⚡ <b>Установка:</b> .exe / .dmg / AppImage / .apk / .ipa из последнего релиза\n⭐ 231 · Swift · AGPL-3.0\n\n#crossdevice #буфер_обмена #opensource\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/ShazanZaidii/AirBridge/HEAD/docs/airbridge.jpg"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/ShazanZaidii/AirBridge",
+  "created_at": "2026-12-18T10:41:18+03:00"
+}

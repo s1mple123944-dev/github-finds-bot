@@ -1,0 +1,15 @@
+{
+  "repo": "lymvista/DeskDive",
+  "url": "https://github.com/lymvista/DeskDive",
+  "title": "DeskDive — голосовой AI-агент для рабочего стола",
+  "category": "mcp",
+  "text": "<b>🤿 DeskDive — голосовой AI-агент, который видит экран и кликает за вас</b>\n\nОткрытая альтернатива OpenAI Skydive весом ~17 МБ на Rust: говорите или пишете задачу, а агент смотрит на экран и сам работает в приложениях. Подключается к любой модели или к вашему кодинг-агенту через MCP.\n\n<b>Что умеет:</b>\n• Голосом или текстом: разобрать ошибку в окне, заполнить форму в разных программах\n• Любая модель: DeepSeek, Gemini Live, Ollama, любой OpenAI-совместимый API\n• Полностью офлайн: локальные Ollama + Whisper — экран и звук не уходят с ПК\n• <code>deskdive mcp</code> для Claude Code, Codex, Cursor и OpenCode\n• Опасные клики — только после кнопки Confirm, мышь или клавиатура ставят на паузу\n\n💻 <b>Платформы:</b> Windows · macOS · Linux\n⚡ <b>Установка:</b> релиз для Windows/macOS/Linux или <code>npx skills add lymvista/DeskDive</code>\n⭐ 3.1k · Rust · Apache-2.0\n\n#AI #MCP #агенты\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "animation",
+      "url": "https://raw.githubusercontent.com/lymvista/DeskDive/HEAD/assets/deskdive-demo.gif"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/lymvista/DeskDive",
+  "created_at": "2026-12-18T21:39:22+03:00"
+}

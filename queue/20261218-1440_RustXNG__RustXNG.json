@@ -1,0 +1,10 @@
+{
+  "repo": "RustXNG/RustXNG",
+  "url": "https://github.com/RustXNG/RustXNG",
+  "title": "RustXNG — свой поисковик для людей и AI-агентов",
+  "category": "self-hosted",
+  "text": "<b>🔎 RustXNG — свой поисковик для людей и AI-агентов</b>\n\nSelf-hosted метапоиск на Rust по мотивам SearXNG: собирает выдачу из независимых поисковиков в один рейтинг, а потом сам открывает страницы и достаёт из них чистый текст. Удобно дать агенту приватный веб-поиск без платных API.\n\n<b>Что умеет:</b>\n• Один бинарник, внешний индекс для старта не нужен\n• <code>/search</code> отдаёт JSON, CSV, RSS или HTML; <code>/scrape</code> — страницу в Markdown со ссылками\n• MCP-инструменты <code>search</code>, <code>read_page</code>, <code>scrape_page</code> (stdio или HTTP)\n• Фильтры по доменам, языку и времени\n• Свой локальный индекс сайтов и импорт дампа Википедии; без телеметрии\n\n💻 <b>Платформы:</b> Windows · macOS · Linux · Docker\n⚡ <b>Установка:</b> <code>cargo install rustxng --locked</code> или бинарник из релизов\n⭐ 1k · Rust · AGPL-3.0\n\n#selfhosted #mcp #поиск\n\n🔗 {link}",
+  "media": [],
+  "fallback_image": "https://opengraph.githubassets.com/1/RustXNG/RustXNG",
+  "created_at": "2026-12-18T14:40:00+03:00"
+}

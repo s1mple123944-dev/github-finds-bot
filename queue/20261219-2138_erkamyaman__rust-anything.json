@@ -1,0 +1,10 @@
+{
+  "repo": "erkamyaman/rust-anything",
+  "url": "https://github.com/erkamyaman/rust-anything",
+  "title": "Rust Anything — переписать проект на Rust и проверить порт",
+  "category": "cli",
+  "text": "<b>🦀 Rust Anything — переписать проект на Rust и доказать, что ничего не сломалось</b>\n\nCLI записывает, что делает исходная программа, прогоняет те же входы через Rust-порт и показывает, где результаты расходятся. Работает с coding-агентом или без него, без аккаунта и телеметрии.\n\n<b>Что умеет:</b>\n• <code>worth-it</code> — замеряет реальный прогон и честно говорит, стоит ли вообще портировать\n• <code>analyze</code> — план миграции: что переносить первым и какие риски\n• <code>record</code> → <code>diff</code> → <code>gate</code> — сверка порта с записью плюс свежие и изменённые входы\n• Порт целого CLI или сервера по маршрутам, с откатом на оригинал\n• TS/JS, Python, Go, Ruby, Java, C, C#, PHP и др.; MCP и скилл для агентов\n\n💻 <b>Платформы:</b> Windows · macOS · Linux\n⚡ <b>Установка:</b> <code>npm install -g rust-anything</code> (или brew, scoop, cargo)\n⭐ 17.6k · Rust · MIT\n\n#cli #rust #ai\n\n🔗 {link}",
+  "media": [],
+  "fallback_image": "https://opengraph.githubassets.com/1/erkamyaman/rust-anything",
+  "created_at": "2026-12-19T21:38:28+03:00"
+}

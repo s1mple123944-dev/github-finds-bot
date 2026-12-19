@@ -1,0 +1,15 @@
+{
+  "repo": "EL4CTEO/shrink-anything",
+  "url": "https://github.com/EL4CTEO/shrink-anything",
+  "title": "shrink-anything — удаляет мёртвый код под контролем тестов",
+  "category": "cli",
+  "text": "<b>✂️ shrink-anything — удаляет мёртвый код и проверяет вашими тестами</b>\n\nНаходит неиспользуемый код, файлы, зависимости и ассеты, удаляет их и после каждого шага гоняет ваши тесты: что проходит — остаётся, что ломает — возвращается. Всё обратимо, а агенту потом читать меньше: на демо −46% токенов.\n\n<b>Что умеет:</b>\n• <code>scan</code> — список того, что можно убрать, ничего не трогая\n• <code>cut -- npm test</code> — режет и откатывает сломавшее\n• <code>weigh dist</code> — где вес сборки: тяжёлые файлы, дубликаты\n• <code>undo</code> — восстановление байт в байт\n• 18 языков; плагин для Claude Code и Codex, встроенный MCP-сервер\n\n💻 <b>Платформы:</b> Windows · macOS · Linux\n⚡ <b>Установка:</b> <code>npm i -g @el4cteo/shrink-anything</code> (или cargo)\n⭐ 635 · Rust · MIT\n\n#cli #devtools #ai\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/EL4CTEO/shrink-anything/main/docs/assets/report.png"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/EL4CTEO/shrink-anything",
+  "created_at": "2026-12-19T21:40:32+03:00"
+}

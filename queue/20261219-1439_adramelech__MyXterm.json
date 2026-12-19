@@ -1,0 +1,23 @@
+{
+  "repo": "adramelech/MyXterm",
+  "url": "https://github.com/adramelech/MyXterm",
+  "title": "MyXterm — бесплатный SSH-клиент и менеджер подключений",
+  "category": "dev-tool",
+  "text": "<b>🖥 MyXterm — бесплатный SSH-клиент и менеджер подключений</b>\n\nОткрытая альтернатива MobaXterm: все серверы, терминалы и файлы в одном окне. Хосты помечаются как PROD/STG/LAB, так что сразу видно, куда уходят твои команды.\n\n<b>Что умеет:</b>\n• Сохранённые сессии и вкладки: SSH, Mosh, Telnet, Serial\n• Панель SFTP рядом с терминалом — файлы того же хоста\n• SSH-туннели: local, remote и SOCKS\n• RDP и VNC прямо во вкладке, X11\n• Палитра команд и 0 % CPU в простое; без подписок, рекламы и телеметрии\n\n💻 <b>Платформы:</b> Windows · macOS · Linux\n⚡ <b>Установка:</b> релиз с GitHub или <code>brew install --cask adramelech/tap/myxterm</code>\n⭐ 312 · Rust · Apache-2.0\n\n#devtools #ssh #opensource\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/adramelech/MyXterm/HEAD/docs/screenshots/hosts-dark.png"
+    },
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/adramelech/MyXterm/HEAD/website/assets/remote/ssh-files.png"
+    },
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/adramelech/MyXterm/HEAD/website/assets/remote/rdp-windows.png"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/adramelech/MyXterm",
+  "created_at": "2026-12-19T14:39:12+03:00"
+}

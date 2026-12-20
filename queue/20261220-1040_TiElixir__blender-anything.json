@@ -1,0 +1,15 @@
+{
+  "repo": "TiElixir/blender-anything",
+  "url": "https://github.com/TiElixir/blender-anything",
+  "title": "Blender Anything — комната с телефона в 3D-сцену Blender",
+  "category": "ai-skill",
+  "text": "<b>🏠 Blender Anything — сними комнату на телефон и получи её 3D-копию в Blender</b>\n\nСкилл для Claude Code: даёшь агенту видео реального места, а он вычисляет, где была камера, измеряет сцену и собирает её в Blender в настоящем размере.\n\n<b>Что умеет:</b>\n• Восстанавливает путь камеры — в сцене есть камера, которая повторяет движение телефона\n• Подбирает свет: экспозицию, блики объектива и цвета по исходному видео\n• Помечает каждый объект как измеренный, оценённый или угаданный — с погрешностью в сантиметрах\n• Берёт в помощь известный размер (плитка, дверь), карту робота-пылесоса или LiDAR-скан\n• На выходе — обычная геометрия, которую можно править и переосвещать\n\n💻 <b>Платформы:</b> Claude Code + Blender 5, ffmpeg, Python 3.10+\n⚡ <b>Установка:</b> <code>/plugin marketplace add TiElixir/blender-anything</code>\n⭐ 1.2k · Python · MIT\n\n#AI #ClaudeCode #Blender\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "animation",
+      "url": "https://raw.githubusercontent.com/TiElixir/blender-anything/HEAD/docs/assets/hero.gif"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/TiElixir/blender-anything",
+  "created_at": "2026-12-20T10:40:57+03:00"
+}

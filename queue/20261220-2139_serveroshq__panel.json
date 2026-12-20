@@ -1,0 +1,15 @@
+{
+  "repo": "serveroshq/panel",
+  "url": "https://github.com/serveroshq/panel",
+  "title": "ServerOS — своя панель управления серверами",
+  "category": "self-hosted",
+  "text": "<b>🖥 ServerOS — своя панель управления серверами</b>\n\nОткрытая веб-панель, которая берёт под контроль VPS у любого провайдера: деплой, мониторинг и бэкапы без жизни в терминале. Серверы остаются у вас, на вашем аккаунте.\n\n<b>Что умеет:</b>\n• Подключает сервер одной командой и показывает CPU, память, диск и обновления\n• Деплоит приложения из Git или шаблона, с доменами и HTTPS\n• Копирует проект в тестовое окружение перед выкладкой\n• Бэкапы по расписанию, проверки аптайма с алертами, статус-страницы и логи в одном месте\n• Воркфлоу: шаги по расписанию, на push или вручную\n\n💻 <b>Платформы:</b> сервер — Linux с Docker; панель — в браузере на любом устройстве\n⚡ <b>Установка:</b> <code>curl -fsSL https://serveros.com/panel.sh | sudo bash</code>\n⭐ 1.4k · PHP · AGPL-3.0\n\n#selfhosted #devops #сервер\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/serveroshq/panel/HEAD/.github/assets/dashboard.png"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/serveroshq/panel",
+  "created_at": "2026-12-20T21:39:33+03:00"
+}

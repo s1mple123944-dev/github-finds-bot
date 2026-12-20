@@ -1,0 +1,15 @@
+{
+  "repo": "Vikrant-Aleph/WispDrop",
+  "url": "https://github.com/Vikrant-Aleph/WispDrop",
+  "title": "WispDrop — AirDrop в браузере между любыми устройствами",
+  "category": "cross-device",
+  "text": "<b>🪁 WispDrop — AirDrop прямо в браузере, между любыми устройствами</b>\n\nНужно перекинуть файл, ссылку или текст с телефона на ПК (или наоборот) без мессенджеров и облака? Открываешь сайт на обоих устройствах — и всё, ни регистрации, ни установки.\n\n<b>Что умеет:</b>\n• В одной сети устройства находят друг друга сами, через интернет — по коду, QR или временной комнате\n• Большие файлы передаются потоком, с докачкой и проверкой SHA-256\n• Данные идут напрямую через WebRTC в зашифрованном канале\n• Коды сопряжения одноразовые и истекают\n• Светлая/тёмная тема, можно поставить как PWA\n\n💻 <b>Платформы:</b> браузер — Windows · macOS · Linux · Android · iOS\n⚡ <b>Установка:</b> не нужна — открыть веб-версию (ссылка в README); свой сервер — <code>docker build</code> + <code>docker run</code>\n⭐ 100+ · JavaScript · GPL-3.0\n\n#crossdevice #filesharing #selfhosted\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/Vikrant-Aleph/WispDrop/HEAD/docs/images/app-preview-en.webp"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/Vikrant-Aleph/WispDrop",
+  "created_at": "2026-12-20T14:40:50+03:00"
+}

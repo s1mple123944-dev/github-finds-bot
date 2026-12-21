@@ -1,0 +1,15 @@
+{
+  "repo": "stencil-hq/tern",
+  "url": "https://github.com/stencil-hq/tern",
+  "title": "Tern — терминал, который ничего не теряет",
+  "category": "dev-tool",
+  "text": "<b>🐦 Tern — терминал, который ничего не теряет</b>\n\nЗакрыл окно или перезагрузил компьютер — все панели вернутся на место, с теми же папками и историей. А ту же сессию можно открыть с телефона или в браузере.\n\n<b>Что умеет:</b>\n• Одна сессия на всех экранах: печатаешь на одном — остальные повторяют\n• Вывод git, docker, kubectl превращает в таблицы и деревья\n• Рядом с терминалом: редактор кода, git-клиент, браузер, SQLite, Jupyter\n• Чаты с Claude Code, Codex и Copilot прямо в панели\n• Показывает Markdown, Mermaid, PDF и картинки; написан на Rust, без Electron\n\n💻 <b>Платформы:</b> Windows · macOS · Linux; Android · iOS и браузер — для подключения к сессиям на ПК\n⚡ <b>Установка:</b> macOS/Linux — <code>curl -fsSL https://stencil.so/tern.sh | sh</code>, Windows — <code>irm https://stencil.so/tern.ps1 | iex</code>\n⭐ 2.5k · Rust · MIT\n\n#devtools #terminal #opensource\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "photo",
+      "url": "https://stencil.so/og/tern.jpg"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/stencil-hq/tern",
+  "created_at": "2026-12-21T21:48:57+03:00"
+}

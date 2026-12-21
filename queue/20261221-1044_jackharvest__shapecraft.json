@@ -1,0 +1,15 @@
+{
+  "repo": "jackharvest/shapecraft",
+  "url": "https://github.com/jackharvest/shapecraft",
+  "title": "ShapeCraft — бесплатный 3D-редактор для ПК",
+  "category": "app",
+  "text": "<b>🧱 ShapeCraft — бесплатный 3D-редактор, где детали лепят мышкой</b>\n\nНужен кронштейн, корпус для электроники или деталь под 3D-принтер, а сложный CAD учить не хочется? Рисуешь контур, вытягиваешь его в объём, скругляешь края — готово. Без аккаунта, облака и подписки.\n\n<b>Что умеет:</b>\n• Эскиз прямо на любой грани, точный размер можно вписать цифрой\n• Вся история шагов редактируется: поменял число — модель перестроилась\n• Открывает STEP, STL, OBJ, 3MF, IGES, .shapr, детали SolidWorks, а DXF и SVG — как эскизы\n• 9 встроенных уроков по 2–7 минут с анимированным указателем\n• Есть CLI и MCP-сервер: AI-агент моделирует, а ты смотришь\n\n💻 <b>Платформы:</b> Windows · macOS (Apple Silicon и Intel) · Linux\n⚡ <b>Установка:</b> скачать сборку в Releases. Они пока не подписаны, поэтому при первом запуске система попросит подтверждение\n⭐ 230+ · Rust · MIT / Apache-2.0\n\n#app #3d #cad\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "animation",
+      "url": "https://raw.githubusercontent.com/jackharvest/shapecraft/HEAD/website/media/handheld.gif"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/jackharvest/shapecraft",
+  "created_at": "2026-12-21T10:44:31+03:00"
+}

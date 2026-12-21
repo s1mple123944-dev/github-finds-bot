@@ -1,0 +1,15 @@
+{
+  "repo": "igorsyrbu/openboard",
+  "url": "https://github.com/igorsyrbu/openboard",
+  "title": "OpenBoard — таск-менеджер для тебя и AI-агентов",
+  "category": "mcp",
+  "text": "<b>📋 OpenBoard — таск-менеджер, где задачи ведёте ты и твой AI-агент</b>\n\nTrello и Jira для личных проектов — перебор: аккаунты, облако, командные тарифы. Здесь нативное приложение для одного человека, а данные лежат в одном файле на твоём компьютере.\n\n<b>Что умеет:</b>\n• Канбан или список: приоритеты, метки, сроки, модули и заметки\n• Главный экран: что просрочено, что горит на этой неделе и что в работе по всем проектам\n• MCP-сервер и CLI: Claude, Codex и другие агенты сами создают, двигают и закрывают задачи\n• Агент «бронирует» задачу, чтобы двое не взялись за одну\n• Экспорт в JSON и ежедневный бэкап\n\n💻 <b>Платформы:</b> Windows 10/11 · macOS · Linux (Ubuntu 24.04+)\n⚡ <b>Установка:</b> DMG или ZIP из Releases (на Mac при первом запуске нужно разрешение в настройках). Агент: <code>claude mcp add openboard -- openboard mcp</code>\n⭐ 900+ · Rust · MIT\n\n#mcp #продуктивность #ai\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/igorsyrbu/openboard/HEAD/site/shared/shots/readme-board.webp"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/igorsyrbu/openboard",
+  "created_at": "2026-12-21T14:47:28+03:00"
+}

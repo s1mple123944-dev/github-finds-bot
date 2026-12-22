@@ -1,0 +1,15 @@
+{
+  "repo": "Jaksenc/icon-design",
+  "url": "https://github.com/Jaksenc/icon-design",
+  "title": "Icon Design — скилл для иконок в стиле вашего приложения",
+  "category": "ai-skill",
+  "text": "<b>🎨 Icon Design — скилл, который рисует иконки под ваш стиль</b>\n\nВаш AI-агент дорисовывает недостающие иконки так, чтобы они не выбивались из набора, или рисует целое семейство с нуля. Результат проверяет рядом с текстом в UI-размерах на светлом и тёмном фоне.\n\n<b>Что умеет:</b>\n• Подстраивается под Lucide, Heroicons, Radix, Material Symbols, SF Symbols, Phosphor или ваши SVG\n• Чинит иконки, которые «уехали» от центра\n• Проверяет папку SVG на баги тёмной темы, непрозрачные белые вырезы и разную толщину линий\n• Делает залитые варианты для активных состояний и превращает набросок в чистый SVG\n\n💻 <b>Платформы:</b> Claude Code, Codex, Cursor и другие агенты\n⚡ <b>Установка:</b> <code>npx skills add Jaksenc/icon-design -g</code>\n⭐ 1.1k · Python · MIT\n\n#ai_skill #claudecode #дизайн\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/Jaksenc/icon-design/HEAD/assets/showcase.png"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/Jaksenc/icon-design",
+  "created_at": "2026-12-22T10:43:30.052310+03:00"
+}

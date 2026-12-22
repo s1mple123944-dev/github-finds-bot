@@ -1,0 +1,15 @@
+{
+  "repo": "leafen-org/leafen",
+  "url": "https://github.com/leafen-org/leafen",
+  "title": "Leafen — Notion, Slack и Google Docs в одном self-hosted сервере",
+  "category": "self-hosted",
+  "text": "<b>🌿 Leafen — Notion, Slack и Google Docs в одном self-hosted сервере</b>\n\nОткрытая замена трём облачным сервисам сразу: заметки и базы, командный чат и диск с офисом живут на вашем сервере под одним аккаунтом.\n\n<b>Что умеет:</b>\n• Страницы и базы данных как в Notion, есть импорт из Notion\n• Мессенджер с каналами и тредами в стиле Slack\n• Диск с общими папками, превью и офисными редакторами документов и таблиц\n• Подключение любых AI-агентов по MCP — Claude, ChatGPT, Codex\n• С телефона — через браузер откуда угодно по встроенному Tailscale\n\n💻 <b>Платформы:</b> сервер в Docker или десктоп-приложение Windows · macOS · Linux; телефон — браузер (Android и iOS)\n⚡ <b>Установка:</b> скачать <code>compose.yaml</code> из репо → <code>docker compose up -d</code>\n⭐ 138 · Go · AGPL-3.0\n\n#selfhosted #notion #opensource\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "animation",
+      "url": "https://raw.githubusercontent.com/leafen-org/leafen/HEAD/assets/readme/leafen-tour.gif"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/leafen-org/leafen",
+  "created_at": "2026-12-22T21:41:05+03:00"
+}

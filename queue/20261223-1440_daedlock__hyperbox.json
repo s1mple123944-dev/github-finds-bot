@@ -1,0 +1,23 @@
+{
+  "repo": "daedlock/hyperbox",
+  "url": "https://github.com/daedlock/hyperbox",
+  "title": "Hyperbox — быстрый почтовый клиент на Rust",
+  "category": "app",
+  "text": "<b>📬 Hyperbox — быстрый почтовый клиент на Rust</b>\n\nВся почта в одном окне: Gmail, Outlook, iCloud, Proton и любой IMAP — рядом календарь и ссылки для записи на встречу. Нативное приложение, не Electron, письма хранятся у вас на компьютере.\n\n<b>Что умеет:</b>\n• Общий входящий для всех аккаунтов, у каждого свой цвет\n• Поиск по всей почте прямо при наборе — локально\n• Работает офлайн: читать, писать и искать можно в поезде\n• Календари Google, Microsoft 365, CalDAV + ссылка, где вам бронируют свободное время\n• Горячие клавиши с пресетами Superhuman, Gmail или Thunderbird, отмена действия на <code>Z</code>\n\n💻 <b>Платформы:</b> Windows · macOS · Linux\n⚡ <b>Установка:</b> <code>brew install --cask daedlock/tap/hyperbox</code>, Scoop на Windows или установщик из релизов\n⭐ 1.5k · Rust · GPL-3.0\n\n#почта #desktop #opensource\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/daedlock/hyperbox/HEAD/docs/images/banner-dark.png"
+    },
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/daedlock/hyperbox/HEAD/docs/images/dark-calendar.png"
+    },
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/daedlock/hyperbox/HEAD/docs/images/dark-palette.png"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/daedlock/hyperbox",
+  "created_at": "2026-12-23T14:40:43.195824+03:00"
+}

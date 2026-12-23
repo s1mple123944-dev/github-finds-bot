@@ -1,0 +1,15 @@
+{
+  "repo": "StanislavV01/pdfctx",
+  "url": "https://github.com/StanislavV01/pdfctx",
+  "title": "pdfctx — поиск по PDF и документам для AI-агентов",
+  "category": "mcp",
+  "text": "<b>📑 pdfctx — поиск по PDF и документам для AI-агентов</b>\n\nДаёт Claude, Cursor и любому MCP-клиенту точный поиск по вашим PDF, Word, PowerPoint, HTML и Markdown — с цитатой, страницей и рамкой вокруг найденного. Индексация без модели и без API-ключей, всё локально.\n\n<b>Что умеет:</b>\n• Собирает документ в дерево разделов, абзацев и таблиц, а не режет на куски\n• Читает таблицы без рамок (как в отчётах SEC) построчно, с заголовками и годами\n• Поиск ~50 мс: BM25 в SQLite, весь индекс — один файл\n• Инструменты <code>search</code>, <code>outline</code>, <code>cite</code>, <code>context_pack</code> под лимит токенов\n• На FinanceBench агент с pdfctx отвечает на 97% вопросов — как PageIndex\n\n💻 <b>Платформы:</b> Windows · macOS · Linux (Python 3.11+), Claude Code, Claude Desktop, Cursor\n⚡ <b>Установка:</b> <code>claude mcp add pdfctx -- uvx pdfctx serve ~/Documents</code>\n⭐ 1.2k · Python · MIT\n\n#mcp #ai #документы\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/StanislavV01/pdfctx/main/docs/demo.png"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/StanislavV01/pdfctx",
+  "created_at": "2026-12-23T21:39:00+03:00"
+}

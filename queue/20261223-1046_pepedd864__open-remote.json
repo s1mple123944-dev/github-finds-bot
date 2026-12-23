@@ -1,0 +1,23 @@
+{
+  "repo": "pepedd864/open-remote",
+  "url": "https://github.com/pepedd864/open-remote",
+  "title": "OpenRemote — открытый удалённый рабочий стол без аккаунтов",
+  "category": "cross-device",
+  "text": "<b>🖥 OpenRemote — открытый удалённый рабочий стол без аккаунтов</b>\n\nУправляй компьютером с телефона, планшета или другого ПК. В одной сети устройства связываются напрямую — без регистрации и серверов, а для доступа из любой точки можно поднять свой сервер.\n\n<b>Что умеет:</b>\n• Аппаратное кодирование H.264/H.265/AV1, несколько мониторов, звук и общий буфер обмена\n• Передача файлов, удалённый терминал и проброс портов\n• Удалённая помощь по ID и коду подтверждения\n• На телефоне — сенсорный режим, экранная мышь и клавиатура, раскладка WASD для игр\n• Любое устройство как беспроводной второй монитор\n\n💻 <b>Платформы:</b> Windows · macOS · Linux (управлять и принимать); Android · iOS (IPA с вашей подписью) · браузер — пульт\n⚡ <b>Установка:</b> релиз под свою ОС или <code>brew install --cask open-remote</code> (после <code>brew tap</code> из README)\n⭐ 320 · Dart · GPL-3.0\n\n#crossdevice #remotedesktop #selfhosted\n\n🔗 {link}",
+  "media": [
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/pepedd864/open-remote/HEAD/assets/screenshots/zh/desktop-device.webp"
+    },
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/pepedd864/open-remote/HEAD/assets/screenshots/zh/android-game-keys.webp"
+    },
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/pepedd864/open-remote/HEAD/assets/screenshots/zh/windows-assistance.webp"
+    }
+  ],
+  "fallback_image": "https://opengraph.githubassets.com/1/pepedd864/open-remote",
+  "created_at": "2026-12-23T10:46:59+03:00"
+}
